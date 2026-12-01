@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto Tag Creator | Joseph Peccarelli</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; background: #0b1120; color: #e5e7eb; line-height: 1.7; }
+header { background: #111827; padding: 20px 8%; border-bottom: 1px solid #263449; }
+nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
+.logo { font-size: 18px; font-weight: bold; color: white; }
+.logo span { display: block; font-size: 11px; color: #60a5fa; letter-spacing: 2px; }
+nav a { color: #cbd5e1; text-decoration: none; font-size: 14px; }
+nav a:hover { color: #60a5fa; }
+.hero { padding: 75px 8%; text-align: center; background: linear-gradient(135deg, #0b1120, #172338); }
+.eyebrow { color: #60a5fa; font-size: 12px; letter-spacing: 3px; font-weight: bold; }
+h1 { font-size: clamp(32px, 5vw, 48px); color: white; margin: 15px 0; }
+.hero p { max-width: 750px; margin: auto; color: #9ca3af; }
+.container { max-width: 1000px; margin: auto; padding: 60px 25px; }
+h2 { color: white; font-size: 25px; margin-bottom: 18px; }
+h3 { color: #60a5fa; margin: 25px 0 10px; }
+p { color: #cbd5e1; margin-bottom: 15px; }
+.info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin: 30px 0 50px; }
+.info-card { background: #172338; border: 1px solid #293b54; border-radius: 8px; padding: 25px; }
+.info-card h3 { margin-top: 0; }
+ul { padding-left: 25px; color: #cbd5e1; }
+li { margin-bottom: 10px; }
+.status { display: inline-block; padding: 6px 14px; background: #172b46; color: #60a5fa; border-radius: 4px; font-size: 12px; letter-spacing: 1px; margin-top: 15px; }
+.button { display: inline-block; padding: 12px 24px; background: #2563eb; color: white; text-decoration: none; border-radius: 5px; margin-top: 20px; border: none; cursor: pointer; font-size: 15px; }
+.button:hover { background: #3b82f6; }
+footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64748b; font-size: 12px; border-top: 1px solid #263449; }
+@media (max-width: 600px) { header { padding: 15px 5%; } nav { justify-content: center; } .hero { padding: 55px 20px; } }
+.protected { display: none; }
+.login-prompt { display: none; background: #172338; border: 1px solid #293b54; border-radius: 8px; padding: 30px; text-align: center; margin: 40px 0; }
+.login-prompt a { color: #60a5fa; }
+.tool-box { background: #172338; border: 1px solid #293b54; border-radius: 8px; padding: 30px; margin: 30px 0; }
+.tool-box h3 { margin-top: 0; }
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">JOSEPH PECCARELLI<span>PROJECTS & CREATIONS</span></div>
+<a href="index.html">← Back to Home</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="eyebrow">FEATURED PROJECT</div>
+<h1>Auto Tag Creator</h1>
+<p>A Python tool that extracts item codes from planogram PDFs and automates tag creation in the Publix Sign Shop system.</p>
+<span class="status">SOFTWARE DEVELOPMENT</span>
+</section>
+
+<main class="container">
+
+<section>
+<h2>About the Project</h2>
+<p>Auto Tag Creator was built to reduce the manual work of creating shelf tags from planogram PDFs.</p>
+<p>The tool reads item codes from PDF planograms and then uses browser automation to enter them into the Sign Shop system, speeding up a repetitive process.</p>
+</section>
+
+<section>
+<h2>Project Features</h2>
+<div class="info-grid">
+<div class="info-card"><h3>📄 PDF Extraction</h3><p>Pulls item codes from planogram PDFs using table detection and validation.</p></div>
+<div class="info-card"><h3>🤖 Browser Automation</h3><p>Automates entry into the Sign Shop website using Selenium and Edge.</p></div>
+<div class="info-card"><h3>✅ Code Validation</h3><p>Filters and validates item codes so only proper codes are processed.</p></div>
+<div class="info-card"><h3>⚡ Faster Workflow</h3><p>Cuts down on manual typing when creating large batches of tags.</p></div>
+</div>
+</section>
+
+<!-- LOGIN PROMPT -->
+<div class="login-prompt">
+    <h2>Setup Guide</h2>
+    <p>This section is protected. Please log in to view the installation instructions.</p>
+    <a href="login.html?return=auto-tag.html" class="button">Log In to Continue</a>
+</div>
+
+<!-- PROTECTED SETUP GUIDE SECTION -->
+<section class="protected">
+    <h2>Setup Guide</h2>
+    <div class="tool-box">
+        <h3>Install on Your Laptop</h3>
+        <p>Follow the step-by-step guide to install Python, the required libraries, and run the Auto Tag Creator on your own computer.</p>
+        <a href="auto-tag-setup.html" class="button">Open Setup Guide</a>
+        <p style="margin-top: 15px; font-size: 13px; color: #9ca3af;">You are logged in. The full installation instructions are available on the setup page.</p>
+    </div>
+</section>
+
+<section>
+<h2>How It Works</h2>
+<ul>
+<li>Select a planogram PDF file.</li>
+<li>The tool extracts and validates item codes from the tables.</li>
+<li>It connects to a controlled Edge browser session.</li>
+<li>Item codes are entered into the Sign Shop batch system automatically.</li>
+</ul>
+</section>
+
+<section>
+<h2>Project Information</h2>
+<div class="info-grid">
+<div class="info-card"><h3>Development Language</h3><p>Python</p></div>
+<div class="info-card"><h3>Key Libraries</h3><p>pdfplumber, Selenium</p></div>
+<div class="info-card"><h3>Project Status</h3><p>Ongoing Development</p></div>
+</div>
+</section>
+
+<a href="index.html" class="button">← Return to Homepage</a>
+
+</main>
+
+<footer>
+<p>© 2026 Joseph Peccarelli - Projects & Creations</p>
+<p>Turning ideas into projects and possibilities into reality.</p>
+</footer>
+
+<script src="auth.js"></script>
+</body>
+</html>
