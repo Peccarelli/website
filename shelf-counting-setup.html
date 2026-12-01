@@ -17,27 +17,24 @@ nav a:hover { color: #60a5fa; }
 .eyebrow { color: #60a5fa; font-size: 12px; letter-spacing: 3px; font-weight: bold; }
 h1 { font-size: clamp(32px, 5vw, 48px); color: white; margin: 15px 0; }
 .hero p { max-width: 750px; margin: auto; color: #9ca3af; }
-.container { max-width: 1000px; margin: auto; padding: 60px 25px; }
-h2 { color: white; font-size: 25px; margin-bottom: 18px; }
-h3 { color: #60a5fa; margin: 25px 0 10px; }
-p { color: #cbd5e1; margin-bottom: 15px; }
-ul, ol { padding-left: 25px; color: #cbd5e1; margin-bottom: 20px; }
-li { margin-bottom: 10px; }
-.code-block { background: #111827; border: 1px solid #293b54; border-radius: 6px; padding: 16px; font-family: Consolas, Monaco, monospace; font-size: 14px; color: #e5e7eb; overflow-x: auto; margin: 15px 0 25px; }
-.info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin: 30px 0 50px; }
-.info-card { background: #172338; border: 1px solid #293b54; border-radius: 8px; padding: 25px; }
-.info-card h3 { margin-top: 0; }
-.status { display: inline-block; padding: 6px 14px; background: #172b46; color: #60a5fa; border-radius: 4px; font-size: 12px; letter-spacing: 1px; margin-top: 15px; }
+.container { max-width: 900px; margin: auto; padding: 50px 25px; }
+h2 { color: white; font-size: 24px; margin-bottom: 16px; }
+h3 { color: #60a5fa; margin: 22px 0 8px; }
+p { color: #cbd5e1; margin-bottom: 14px; }
+ul, ol { padding-left: 22px; color: #cbd5e1; margin-bottom: 18px; }
+li { margin-bottom: 8px; }
+.code-block { background: #111827; border: 1px solid #293b54; border-radius: 6px; padding: 14px 16px; font-family: Consolas, Monaco, monospace; font-size: 14px; color: #e5e7eb; overflow-x: auto; margin: 12px 0 20px; }
+.status { display: inline-block; padding: 6px 14px; background: #172b46; color: #60a5fa; border-radius: 4px; font-size: 12px; letter-spacing: 1px; margin-top: 12px; }
 .button { display: inline-block; padding: 12px 24px; background: #2563eb; color: white; text-decoration: none; border-radius: 5px; margin-top: 20px; border: none; cursor: pointer; font-size: 15px; }
 .button:hover { background: #3b82f6; }
-.download-btn { display: inline-block; padding: 10px 20px; background: #059669; color: white; text-decoration: none; border-radius: 5px; margin: 8px 8px 8px 0; font-size: 14px; }
+.download-btn { display: inline-block; padding: 10px 18px; background: #059669; color: white; text-decoration: none; border-radius: 5px; margin: 6px 8px 6px 0; font-size: 14px; }
 .download-btn:hover { background: #10b981; }
 footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64748b; font-size: 12px; border-top: 1px solid #263449; }
 @media (max-width: 600px) { header { padding: 15px 5%; } nav { justify-content: center; } .hero { padding: 55px 20px; } }
 .protected { display: none; }
 .login-prompt { display: none; background: #172338; border: 1px solid #293b54; border-radius: 8px; padding: 30px; text-align: center; margin: 40px 0; }
 .login-prompt a { color: #60a5fa; }
-.note { background: #172338; border-left: 4px solid #60a5fa; padding: 15px 20px; margin: 20px 0; border-radius: 4px; }
+.note { background: #172338; border-left: 4px solid #60a5fa; padding: 14px 18px; margin: 16px 0; border-radius: 4px; }
 </style>
 </head>
 <body>
@@ -52,7 +49,7 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <section class="hero">
 <div class="eyebrow">SETUP GUIDE</div>
 <h1>Shelf Counting Database</h1>
-<p>Instructions for installing and running the Python shelf counting tool on your own computer.</p>
+<p>Install Python and the required libraries to run the shelf counting tool on your laptop.</p>
 <span class="status">INTERNAL USE</span>
 </section>
 
@@ -69,60 +66,58 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <div class="protected">
 
 <section>
-<h2>Overview</h2>
-<p>This guide walks you through installing Python and the required libraries so you can run the Shelf Counting Database on a Windows or Mac laptop.</p>
-<p>The program is a desktop application. Once installed, you can open it locally and process Excel gondola files.</p>
-</section>
-
-<section>
 <h2>1. Install Python</h2>
-<p>Download and install Python 3.11 or newer from the official website:</p>
-<p><a href="https://www.python.org/downloads/" target="_blank" style="color: #60a5fa;">https://www.python.org/downloads/</a></p>
+<p>Download Python 3.11 or newer from the official site:</p>
+<p><a href="https://www.python.org/downloads/" target="_blank" style="color: #60a5fa;">python.org/downloads</a></p>
 <ul>
-<li><strong>Windows:</strong> During installation, check the box that says <em>“Add Python to PATH”</em>.</li>
-<li><strong>Mac:</strong> The official installer is recommended. You can also use Homebrew if you prefer.</li>
+<li><strong>Windows:</strong> Check the box that says “Add Python to PATH” during installation.</li>
+<li><strong>Mac:</strong> Use the official installer (or Homebrew if you prefer).</li>
 </ul>
-<p>After installing, open a terminal (Command Prompt on Windows, Terminal on Mac) and verify:</p>
+<p>Open a terminal and confirm it works:</p>
 <div class="code-block">python --version</div>
 <p>or</p>
 <div class="code-block">python3 --version</div>
 </section>
 
 <section>
-<h2>2. Download the Program Files</h2>
-<p>Download both files below and place them in the same folder on your computer (example: <code>Documents/ShelfCounter</code>).</p>
+<h2>2. Download the Files</h2>
+<p>Download both files and put them in the same folder on your computer (example: <code>Documents/ShelfCounter</code>).</p>
 <p>
 <a href="downloads/requirements.txt" class="download-btn" download>Download requirements.txt</a>
 <a href="https://github.com/Peccarelli/retail-tools/raw/main/shelf_counter.py" class="download-btn" target="_blank" download="shelf_counter.py">Download shelf_counter.py</a>
 </p>
-<p style="font-size: 14px; color: #9ca3af;">If the shelf_counter.py link requires a login, download it directly from the private repository and place it in the same folder as requirements.txt.</p>
+<p style="font-size: 14px; color: #9ca3af;">If the shelf_counter.py link asks for a login, download it from the private repository instead and place it next to requirements.txt.</p>
 </section>
 
 <section>
 <h2>3. Install Dependencies</h2>
-<p>Open a terminal in the folder where you saved the files, then run:</p>
+<p>Open a terminal and navigate to the folder that contains <code>requirements.txt</code>, or copy the full path to the file.</p>
+<p>Then run:</p>
 <div class="code-block">pip install -r requirements.txt</div>
-<p>or, if that command is not found:</p>
+<p>If you are not in the same folder, use the full path instead:</p>
+<div class="code-block">pip install -r "C:\Users\YourName\Documents\ShelfCounter\requirements.txt"</div>
+<p style="font-size: 14px; color: #9ca3af;">Replace the path above with the actual location of your file. You can right-click the file in File Explorer and choose “Copy as path” on Windows.</p>
+<p>If <code>pip</code> is not found, use:</p>
 <div class="code-block">python -m pip install -r requirements.txt</div>
-<p>This installs the two required libraries: <strong>openpyxl</strong> (for Excel files) and <strong>colorama</strong> (for colored terminal output).</p>
+<p>This installs <strong>openpyxl</strong> (Excel support) and <strong>colorama</strong> (colored terminal output).</p>
 </section>
 
 <section>
 <h2>4. Run the Program</h2>
-<p>In the same terminal, start the application with:</p>
+<p>From the same folder, start the tool:</p>
 <div class="code-block">python shelf_counter.py</div>
 <p>or</p>
 <div class="code-block">python3 shelf_counter.py</div>
-<p>A menu will appear. From there you can process an Excel gondola file, enter data manually, or compare two files.</p>
+<p>A menu will appear. You can process an Excel gondola file, enter data manually, or compare two files.</p>
 </section>
 
 <section>
-<h2>5. Tips</h2>
+<h2>Tips</h2>
 <ul>
-<li>Excel files must be in <code>.xlsx</code> format.</li>
-<li>The program looks for gondola labels in row 2 (example: <code>1A</code>, <code>2B</code>).</li>
-<li>Descriptions with footage (example: <code>Cereal - 8'</code>) are automatically detected.</li>
-<li>If a description is not recognized, the program will ask you to choose the closest match or skip it.</li>
+<li>Excel files must be <code>.xlsx</code> format.</li>
+<li>Gondola labels are read from row 2 (example: <code>1A</code>, <code>2B</code>).</li>
+<li>Descriptions that include footage (example: <code>Cereal - 8'</code>) are detected automatically.</li>
+<li>Unrecognized descriptions will prompt you to pick a match or skip.</li>
 </ul>
 </section>
 
@@ -130,22 +125,22 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <h2>Troubleshooting</h2>
 <div class="note">
 <p><strong>pip: command not found</strong><br>
-Use <code>python -m pip</code> or <code>python3 -m pip</code> instead of just <code>pip</code>.</p>
+Use <code>python -m pip</code> or <code>python3 -m pip</code> instead.</p>
 </div>
 <div class="note">
 <p><strong>externally-managed-environment error</strong><br>
-Create a virtual environment:</p>
+Create a virtual environment first:</p>
 <div class="code-block">python3 -m venv venv<br>source venv/bin/activate   # Mac/Linux<br>venv\Scripts\activate      # Windows<br>pip install -r requirements.txt</div>
 </div>
 <div class="note">
 <p><strong>Tkinter errors on Mac</strong><br>
-Install Python from python.org rather than the system version, or install the tkinter package via your package manager.</p>
+Install Python from python.org instead of the system version.</p>
 </div>
 </section>
 
 <section>
 <h2>Need Help?</h2>
-<p>If you run into issues installing or running the program, contact the team lead with a screenshot of the error message.</p>
+<p>If you run into issues, contact the team lead with a screenshot of the error.</p>
 </section>
 
 </div><!-- end protected -->
