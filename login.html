@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Joseph Peccarelli</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    background: #111827;
+    padding: 20px 8%;
+    border-bottom: 1px solid #263449;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+.logo span {
+    display: block;
+    font-size: 11px;
+    color: #60a5fa;
+    letter-spacing: 2px;
+}
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+}
+nav a:hover { color: #60a5fa; }
+
+.login-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.login-box {
+    background: #172338;
+    border: 1px solid #293b54;
+    border-radius: 10px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-box h1 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.login-box p {
+    color: #9ca3af;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+input[type="password"] {
+    width: 100%;
+    padding: 14px 16px;
+    background: #0b1120;
+    border: 1px solid #293b54;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+input[type="password"]:focus {
+    outline: none;
+    border-color: #60a5fa;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #3b82f6;
+}
+
+.error {
+    color: #f87171;
+    font-size: 13px;
+    margin-top: 15px;
+    display: none;
+}
+
+footer {
+    background: #080d18;
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 12px;
+    border-top: 1px solid #263449;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">
+            JOSEPH PECCARELLI
+            <span>PROJECTS & CREATIONS</span>
+        </div>
+        <a href="index.html">← Back to Home</a>
+    </nav>
+</header>
+
+<div class="login-container">
+    <div class="login-box">
+        <h1>Tools Access</h1>
+        <p>Enter the shared password to unlock the Run Tool sections.</p>
+
+        <form id="loginForm">
+            <input type="password" id="password" placeholder="Password" required autofocus>
+            <button type="submit">Log In</button>
+        </form>
+
+        <div class="error" id="errorMsg">Incorrect password. Please try again.</div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Joseph Peccarelli - Projects & Creations</p>
+</footer>
+
+<script src="auth.js"></script>
+<script>
+    // If already logged in, go back to where they came from
+    if (isLoggedIn()) {
+        const params = new URLSearchParams(window.location.search);
+        const returnPage = params.get("return") || "index.html";
+        window.location.href = returnPage;
+    }
+
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+        const password = document.getElementById("password").value;
+
+        if (login(password)) {
+            const params = new URLSearchParams(window.location.search);
+            const returnPage = params.get("return") || "index.html";
+            window.location.href = returnPage;
+        } else {
+            document.getElementById("errorMsg").style.display = "block";
+            document.getElementById("password").value = "";
+            document.getElementById("password").focus();
+        }
+    });
+</script>
+
+</body>
+</html>
