@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1120">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="JP Desk">
+<title>JP Desk</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #0b1120; color: #e8edf5; }
+  body {
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+  }
+  button, [role="button"] { cursor: pointer; }
+  button, input, select { font: inherit; color: inherit; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+  header { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+  .eyebrow { margin: 0; color: #60a5fa; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; }
+  h1 { margin: 4px 0 0; font-size: 30px; letter-spacing: -0.03em; }
+  h2 { margin: 0; font-size: 18px; }
+  .btn {
+    min-height: 44px;
+    border: 0;
+    border-radius: 999px;
+    background: #2563eb;
+    color: #f8fafc;
+    padding: 0 16px;
+    font-weight: 600;
+  }
+  .btn:disabled { opacity: 0.6; }
+  .btn.ghost { background: #182336; box-shadow: inset 0 0 0 1px #243044; }
+  .card {
+    margin-top: 16px;
+    background: #121a2b;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: inset 0 0 0 1px #243044;
+  }
+  .muted { color: #8b9bb4; }
+  .ok { color: #34d399; }
+  .warn { color: #fbbf24; }
+  .bad { color: #f87171; }
+  .grid { display: grid; gap: 16px; }
+  @media (min-width: 700px) { .grid.two { grid-template-columns: 1fr 1fr; } }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+  .row, .link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 52px;
+    margin-top: 8px;
+    padding: 10px 12px;
+    background: #182336;
+    border-radius: 14px;
+    box-shadow: inset 0 0 0 1px #243044;
+  }
+  .link a { color: inherit; text-decoration: none; min-width: 0; flex: 1; }
+  .link a span, .name { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tiny { font-size: 13px; }
+  .icon-btn {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: transparent;
+    color: #f87171;
+    font-size: 18px;
+  }
+  label { display: grid; gap: 4px; margin-top: 10px; font-size: 14px; }
+  input, select {
+    min-height: 44px;
+    border: 0;
+    border-radius: 12px;
+    background: #0b1120;
+    padding: 0 12px;
+    box-shadow: inset 0 0 0 1px #243044;
+  }
+  .place { display: flex; gap: 8px; margin-top: 12px; }
+  .place input { flex: 1; min-width: 0; }
+  .group { margin-top: 14px; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; }
+  footer { margin-top: 22px; text-align: center; font-size: 13px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">Personal</p>
+      <h1>JP Desk</h1>
+    </div>
+    <button class="btn" id="refresh" type="button">Refresh</button>
+  </header>
+
+  <section class="card">
+    <p class="tiny muted">Overall site status</p>
+    <h2 id="summary" class="muted">Checking the homeserver</h2>
+    <p class="tiny muted" id="summary-detail">Probing pages and download gates.</p>
+  </section>
+
+  <div class="grid two">
+    <section class="card">
+      <h2>Raspberry Pi</h2>
+      <p id="conn" class="muted" style="font-size:22px;font-weight:650;margin:8px 0 0;">Checking…</p>
+      <div class="stats">
+        <div>
+          <div class="tiny muted">Response</div>
+          <div id="latency">—</div>
+          <div class="tiny muted" id="speed">—</div>
+        </div>
+        <div>
+          <div class="tiny muted">Temperature</div>
+          <div id="tempf">—</div>
+          <div class="tiny muted" id="tempc">Not reporting</div>
+        </div>
+      </div>
+      <p class="tiny muted" id="extra"></p>
+      <p class="tiny muted" id="hw-note">Waiting for the Pi reading.</p>
+    </section>
+    <section class="card">
+      <h2>Weather</h2>
+      <p id="wtemp" style="font-size:22px;font-weight:650;margin:8px 0 0;">—</p>
+      <p class="tiny muted" id="wlabel">Loading</p>
+      <form class="place" id="place-form">
+        <label class="sr" for="place" style="position:absolute;left:-999px;">Weather place</label>
+        <input id="place" value="Jacksonville" autocomplete="off">
+        <button class="btn ghost" type="submit">Update</button>
+      </form>
+    </section>
+  </div>
+
+  <div class="grid two">
+    <section class="card">
+      <h2>Pages</h2>
+      <div id="pages"></div>
+    </section>
+    <section class="card">
+      <h2>Download gates</h2>
+      <div id="gates"></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+      <h2>Quick links</h2>
+      <button class="btn ghost" id="reset" type="button">Reset</button>
+    </div>
+    <div id="links"></div>
+    <form id="add-form">
+      <label class="muted">Label<input id="label" maxlength="80" required></label>
+      <label class="muted">Link<input id="href" inputmode="url" placeholder="https://" required></label>
+      <label class="muted">Group
+        <select id="group">
+          <option>Site</option>
+          <option>Projects</option>
+          <option>GitHub</option>
+          <option selected>Personal</option>
+        </select>
+      </label>
+      <p class="tiny bad" id="form-error"></p>
+      <button class="btn" style="width:100%;margin-top:12px;" type="submit">Add link</button>
+    </form>
+  </section>
+
+  <footer class="muted">On your phone, use Share, then Add to Home Screen.</footer>
+</main>
+<script src="auth.js"></script>
+<script>
+if (!requireLogin()) {
+  /* redirected to login */
+} else {
+  const PAGES = [
+    { id: "home", name: "Home", url: "index.html" },
+    { id: "shelf", name: "Shelf", url: "projects.html" },
+    { id: "auto-tag", name: "Auto tag", url: "auto-tag.html" },
+    { id: "login", name: "Login", url: "login.html" }
+  ];
+  const GATES = [
+    { id: "auto-tag-py", name: "Auto tag file", url: "downloads/auto_tag1029.py" },
+    { id: "shelf-py", name: "Shelf file", url: "downloads/ShelfCounter10.28.py" }
+  ];
+  const GROUPS = ["Site", "Projects", "GitHub", "Personal"];
+  const LINK_KEY = "jp-desk-links-v1";
+  const PLACE_KEY = "jp-desk-place";
+  const DEFAULT_LINKS = [
+    { id: "home", label: "Home", href: "index.html", group: "Site" },
+    { id: "login", label: "Login", href: "login.html", group: "Site" },
+    { id: "shelf", label: "Shelf", href: "projects.html", group: "Projects" },
+    { id: "auto-tag", label: "Auto tag", href: "auto-tag.html", group: "Projects" },
+    { id: "store-visits", label: "Store visits", href: "store-visitation.html", group: "Projects" },
+    { id: "raspberry-pi", label: "Raspberry Pi", href: "raspberry-pi.html", group: "Projects" },
+    { id: "home-automation", label: "Home automation", href: "home-automation.html", group: "Projects" },
+    { id: "future-projects", label: "Future projects", href: "future-projects.html", group: "Projects" },
+    { id: "website", label: "Website repo", href: "https://github.com/Peccarelli/website", group: "GitHub" },
+    { id: "tools", label: "Tools repo", href: "https://github.com/Peccarelli/retail-tools", group: "GitHub" }
+  ];
+
+  const summary = document.getElementById("summary");
+  const summaryDetail = document.getElementById("summary-detail");
+  let links = loadLinks();
+  let place = localStorage.getItem(PLACE_KEY) || "Jacksonville";
+  document.getElementById("place").value = place;
+
+  function loadLinks() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(LINK_KEY) || "");
+      if (Array.isArray(parsed) && parsed.length) return parsed;
+    } catch (e) {}
+    return DEFAULT_LINKS.map(function (item) { return Object.assign({}, item); });
+  }
+
+  function saveLinks() {
+    localStorage.setItem(LINK_KEY, JSON.stringify(links));
+  }
+
+  function tone(ok, detail) {
+    if (ok && detail === "Protected") return "warn";
+    if (ok) return "ok";
+    if (detail && detail.indexOf("Open") === 0) return "warn";
+    return "bad";
+  }
+
+  function speedWord(ms) {
+    if (ms < 250) return "Quick";
+    if (ms < 700) return "Steady";
+    return "Slow";
+  }
+
+  function row(result) {
+    return '<div class="row"><div><div class="name">' + result.name +
+      '</div><div class="tiny ' + tone(result.ok, result.detail) + '">' + result.detail +
+      (result.status ? " · " + result.status : "") +
+      '</div></div><div class="tiny muted">' + result.ms + " ms</div></div>";
+  }
+
+  async function probe(target, kind) {
+    const started = performance.now();
+    try {
+      const response = await fetch(target.url, { cache: "no-store", redirect: "manual" });
+      const ms = Math.round(performance.now() - started);
+      if (kind === "gate") {
+        if (response.type === "opaqueredirect" || (response.status >= 300 && response.status < 400)) {
+          return { name: target.name, ok: true, detail: "Protected", status: response.status || 302, ms: ms };
+        }
+        if (response.status >= 200 && response.status < 300) {
+          return { name: target.name, ok: false, detail: "Open, not gated", status: response.status, ms: ms };
+        }
+      } else if (response.ok || response.type === "opaqueredirect") {
+        return { name: target.name, ok: true, detail: "Up", status: response.status || 200, ms: ms };
+      }
+      return { name: target.name, ok: false, detail: response.status ? "HTTP " + response.status : "Unreachable", status: response.status, ms: ms };
+    } catch (e) {
+      return { name: target.name, ok: false, detail: "Unreachable", status: 0, ms: Math.round(performance.now() - started) };
+    }
+  }
+
+  function weatherLabel(code) {
+    if (code === 0) return "Clear";
+    if (code <= 3) return "Cloudy";
+    if (code <= 48) return "Fog";
+    if (code <= 67) return "Rain";
+    if (code <= 77) return "Snow";
+    if (code <= 82) return "Showers";
+    if (code >= 95) return "Thunderstorm";
+    return "Weather";
+  }
+
+  async function loadWeather(city) {
+    const label = document.getElementById("wlabel");
+    const temp = document.getElementById("wtemp");
+    try {
+      const geoRes = await fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(city) + "&count=1&language=en&format=json");
+      const geo = await geoRes.json();
+      const hit = geo.results && geo.results[0];
+      if (!hit) { temp.textContent = "—"; label.textContent = "Place not found"; return; }
+      const wxRes = await fetch("https://api.open-meteo.com/v1/forecast?latitude=" + hit.latitude + "&longitude=" + hit.longitude + "&current=temperature_2m,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph");
+      const wx = await wxRes.json();
+      const current = wx.current || {};
+      temp.textContent = Math.round(current.temperature_2m) + "°F";
+      label.textContent = weatherLabel(current.weather_code) + (current.wind_speed_10m != null ? " · wind " + Math.round(current.wind_speed_10m) + " mph" : "");
+    } catch (e) {
+      temp.textContent = "—";
+      label.textContent = "Weather unavailable";
+    }
+  }
+
+  async function loadHardware() {
+    const note = document.getElementById("hw-note");
+    const extra = document.getElementById("extra");
+    try {
+      const response = await fetch("pi-status.json", { cache: "no-store" });
+      if (!response.ok) throw new Error("missing");
+      const data = await response.json();
+      if (typeof data.temp_c === "number") {
+        document.getElementById("tempf").textContent = Math.round(data.temp_c * 9 / 5 + 32) + "°F";
+        document.getElementById("tempc").textContent = (Math.round(data.temp_c * 10) / 10) + "°C";
+        note.textContent = "Reported by the Pi.";
+      } else {
+        note.textContent = "Pi file is there, but it has no temperature yet.";
+      }
+      const bits = [];
+      if (typeof data.uptime_sec === "number") bits.push("Up " + (Math.round(data.uptime_sec / 360) / 10) + " h");
+      if (typeof data.load1 === "number") bits.push("Load " + data.load1);
+      extra.textContent = bits.join(" · ");
+    } catch (e) {
+      document.getElementById("tempf").textContent = "—";
+      document.getElementById("tempc").textContent = "Not reporting";
+      extra.textContent = "";
+      note.textContent = "Online through the site. Temperature shows up after the Pi writes pi-status.json.";
+    }
+  }
+
+  function esc(value) {
+    return String(value).replace(/[&<>"']/g, function (ch) {
+      return { "&": "&", "<": "<", ">": ">", '"': """, "'": "&#39;" }[ch];
+    });
+  }
+
+  function renderLinks() {
+    const root = document.getElementById("links");
+    root.innerHTML = GROUPS.map(function (group) {
+      const items = links.filter(function (item) { return item.group === group; });
+      if (!items.length) return "";
+      return '<div class="group muted">' + esc(group) + "</div>" + items.map(function (item) {
+        return '<div class="link"><a href="' + esc(item.href) + '" target="_blank" rel="noreferrer"><span>' +
+          esc(item.label) + '</span><span class="tiny muted">' + esc(item.href) +
+          '</span></a><button class="icon-btn" type="button" data-id="' + esc(item.id) + '" aria-label="Remove ' +
+          esc(item.label) + '">×</button></div>';
+      }).join("");
+    }).join("");
+    root.querySelectorAll("button").forEach(function (button) {
+      button.addEventListener("click", function () {
+        links = links.filter(function (item) { return item.id !== button.getAttribute("data-id"); });
+        saveLinks();
+        renderLinks();
+      });
+    });
+  }
+
+  async function refresh() {
+    const button = document.getElementById("refresh");
+    button.disabled = true;
+    summary.textContent = "Checking the homeserver";
+    summary.className = "muted";
+    const pageResults = await Promise.all(PAGES.map(function (item) { return probe(item, "page"); }));
+    const gateResults = await Promise.all(GATES.map(function (item) { return probe(item, "gate"); }));
+    const home = pageResults[0];
+    document.getElementById("pages").innerHTML = pageResults.map(row).join("");
+    document.getElementById("gates").innerHTML = gateResults.map(row).join("");
+    const connected = home && home.ok;
+    const conn = document.getElementById("conn");
+    conn.textContent = connected ? "Connected" : "No connection";
+    conn.className = connected ? "ok" : "bad";
+    document.getElementById("latency").textContent = (home ? home.ms : "—") + " ms";
+    document.getElementById("speed").textContent = home ? speedWord(home.ms) : "—";
+    const all = pageResults.concat(gateResults);
+    const okCount = all.filter(function (item) { return item.ok; }).length;
+    const pageDown = pageResults.some(function (item) { return !item.ok; });
+    const gateIssue = gateResults.some(function (item) { return !item.ok; });
+    summaryDetail.textContent = okCount + " of " + all.length + " checks ok · " + new Date().toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    if (pageDown) { summary.textContent = "Something is down"; summary.className = "bad"; }
+    else if (gateIssue) { summary.textContent = "A download is not gated"; summary.className = "warn"; }
+    else { summary.textContent = "Everything looks healthy"; summary.className = "ok"; }
+    await Promise.all([loadHardware(), loadWeather(place)]);
+    button.disabled = false;
+  }
+
+  document.getElementById("refresh").addEventListener("click", refresh);
+  document.getElementById("reset").addEventListener("click", function () {
+    links = DEFAULT_LINKS.map(function (item) { return Object.assign({}, item); });
+    saveLinks();
+    renderLinks();
+  });
+  document.getElementById("place-form").addEventListener("submit", function (event) {
+    event.preventDefault();
+    place = document.getElementById("place").value.trim() || "Jacksonville";
+    document.getElementById("place").value = place;
+    localStorage.setItem(PLACE_KEY, place);
+    loadWeather(place);
+  });
+  document.getElementById("add-form").addEventListener("submit", function (event) {
+    event.preventDefault();
+    const label = document.getElementById("label").value.trim();
+    const href = document.getElementById("href").value.trim();
+    const error = document.getElementById("form-error");
+    let url;
+    try { url = new URL(href, window.location.href); }
+    catch (e) { error.textContent = "Use a full link."; return; }
+    if (url.protocol !== "http:" && url.protocol !== "https:") { error.textContent = "Use an http or https link."; return; }
+    links.push({ id: String(Date.now()), label: label, href: url.href, group: document.getElementById("group").value });
+    saveLinks();
+    renderLinks();
+    event.target.reset();
+    document.getElementById("group").value = "Personal";
+    error.textContent = "";
+  });
+
+  renderLinks();
+  refresh();
+}
+</script>
+</body>
+</html>
