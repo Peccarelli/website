@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto Tag Setup Guide | Joseph Peccarelli</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; background: #0b1120; color: #e5e7eb; line-height: 1.7; }
+header { background: #111827; padding: 20px 8%; border-bottom: 1px solid #263449; }
+nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
+.logo { font-size: 18px; font-weight: bold; color: white; }
+.logo span { display: block; font-size: 11px; color: #60a5fa; letter-spacing: 2px; }
+nav a { color: #cbd5e1; text-decoration: none; font-size: 14px; }
+nav a:hover { color: #60a5fa; }
+.hero { padding: 75px 8%; text-align: center; background: linear-gradient(135deg, #0b1120, #172338); }
+.eyebrow { color: #60a5fa; font-size: 12px; letter-spacing: 3px; font-weight: bold; }
+h1 { font-size: clamp(32px, 5vw, 48px); color: white; margin: 15px 0; }
+.hero p { max-width: 750px; margin: auto; color: #9ca3af; }
+.container { max-width: 900px; margin: auto; padding: 50px 25px; }
+h2 { color: white; font-size: 24px; margin-bottom: 16px; }
+h3 { color: #60a5fa; margin: 22px 0 8px; }
+p { color: #cbd5e1; margin-bottom: 14px; }
+ul, ol { padding-left: 22px; color: #cbd5e1; margin-bottom: 18px; }
+li { margin-bottom: 8px; }
+.code-block { background: #111827; border: 1px solid #293b54; border-radius: 6px; padding: 14px 16px; font-family: Consolas, Monaco, monospace; font-size: 14px; color: #e5e7eb; overflow-x: auto; margin: 12px 0 20px; }
+.status { display: inline-block; padding: 6px 14px; background: #172b46; color: #60a5fa; border-radius: 4px; font-size: 12px; letter-spacing: 1px; margin-top: 12px; }
+.button { display: inline-block; padding: 12px 24px; background: #2563eb; color: white; text-decoration: none; border-radius: 5px; margin-top: 20px; border: none; cursor: pointer; font-size: 15px; }
+.button:hover { background: #3b82f6; }
+.download-btn { display: inline-block; padding: 10px 18px; background: #059669; color: white; text-decoration: none; border-radius: 5px; margin: 6px 8px 6px 0; font-size: 14px; }
+.download-btn:hover { background: #10b981; }
+footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64748b; font-size: 12px; border-top: 1px solid #263449; }
+@media (max-width: 600px) { header { padding: 15px 5%; } nav { justify-content: center; } .hero { padding: 55px 20px; } }
+.protected { display: none; }
+.login-prompt { display: none; background: #172338; border: 1px solid #293b54; border-radius: 8px; padding: 30px; text-align: center; margin: 40px 0; }
+.login-prompt a { color: #60a5fa; }
+.note { background: #172338; border-left: 4px solid #60a5fa; padding: 14px 18px; margin: 16px 0; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">JOSEPH PECCARELLI<span>PROJECTS & CREATIONS</span></div>
+<a href="auto-tag.html">← Back to Auto Tag</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="eyebrow">SETUP GUIDE</div>
+<h1>Auto Tag Creator</h1>
+<p>Install Python and the required libraries to run the Auto Tag Creator on your laptop.</p>
+<span class="status">INTERNAL USE</span>
+</section>
+
+<main class="container">
+
+<!-- LOGIN PROMPT -->
+<div class="login-prompt">
+    <h2>Protected Content</h2>
+    <p>This setup guide is restricted. Please log in to view the instructions.</p>
+    <a href="login.html?return=auto-tag-setup.html" class="button">Log In to Continue</a>
+</div>
+
+<!-- PROTECTED CONTENT -->
+<div class="protected">
+
+<section>
+<h2>1. Install Python</h2>
+<p>Download Python 3.11 or newer from the official site:</p>
+<p><a href="https://www.python.org/downloads/" target="_blank" style="color: #60a5fa;">python.org/downloads</a></p>
+<ul>
+<li><strong>Windows:</strong> Check the box that says “Add Python to PATH” during installation.</li>
+<li><strong>Mac:</strong> Use the official installer (or Homebrew if you prefer).</li>
+</ul>
+<p>Open a terminal and confirm it works:</p>
+<div class="code-block">python --version</div>
+<p>or</p>
+<div class="code-block">python3 --version</div>
+</section>
+
+<section>
+<h2>2. Download the Files</h2>
+<p>Download both files and put them in the same folder on your computer (example: <code>Documents/AutoTag</code>).</p>
+<p>
+<a href="downloads/requirements-auto-tag.txt" class="download-btn" download="requirements-auto-tag.txt">Download requirements-auto-tag.txt</a>
+<a href="downloads/auto_tag1029.py" class="download-btn" download="auto_tag1029.py">Download auto_tag1029.py</a>
+</p>
+<div class="note">
+<p><strong>If the .py file opens as text in the browser</strong><br>
+Right-click the download button and choose <em>Save link as…</em>, then save the file as <code>auto_tag1029.py</code>.</p>
+</div>
+</section>
+
+<section>
+<h2>3. Install Dependencies</h2>
+<p>Open a terminal and navigate to the folder that contains <code>requirements-auto-tag.txt</code>, or use the full path to the file.</p>
+<p>Then run:</p>
+<div class="code-block">pip install -r requirements-auto-tag.txt</div>
+<p>If you are not in the same folder, use the full path instead:</p>
+<div class="code-block">pip install -r "C:\Users\YourName\Documents\AutoTag\requirements-auto-tag.txt"</div>
+<p style="font-size: 14px; color: #9ca3af;">Replace the path above with the actual location of your file.</p>
+<p>If <code>pip</code> is not found, use:</p>
+<div class="code-block">python -m pip install -r requirements-auto-tag.txt</div>
+<p>This installs <strong>pdfplumber</strong> (PDF table extraction) and <strong>selenium</strong> (browser automation).</p>
+</section>
+
+<section>
+<h2>4. Additional Requirement: Microsoft Edge</h2>
+<p>The tool uses Selenium with Microsoft Edge. Make sure Edge is installed on your computer.</p>
+<p>The script will launch or attach to a controlled Edge session. You may need to be logged into the Sign Shop site in that browser profile the first time.</p>
+</section>
+
+<section>
+<h2>5. Run the Program</h2>
+<p>From the same folder, start the tool:</p>
+<div class="code-block">python auto_tag1029.py</div>
+<p>or</p>
+<div class="code-block">python3 auto_tag1029.py</div>
+<p>Follow the on-screen prompts to select a PDF and process the item codes.</p>
+</section>
+
+<section>
+<h2>Troubleshooting</h2>
+<div class="note">
+<p><strong>pip: command not found</strong><br>
+Use <code>python -m pip</code> or <code>python3 -m pip</code> instead.</p>
+</div>
+<div class="note">
+<p><strong>externally-managed-environment error</strong><br>
+Create a virtual environment first:</p>
+<div class="code-block">python3 -m venv venv<br>source venv/bin/activate   # Mac/Linux<br>venv\Scripts\activate      # Windows<br>pip install -r requirements-auto-tag.txt</div>
+</div>
+<div class="note">
+<p><strong>Edge / Selenium issues</strong><br>
+Make sure Microsoft Edge is installed and up to date. The script uses a dedicated user data folder so it does not interfere with your normal browser profile.</p>
+</div>
+</section>
+
+<section>
+<h2>Need Help?</h2>
+<p>If you run into issues, contact the team lead with a screenshot of the error.</p>
+</section>
+
+</div><!-- end protected -->
+
+<a href="auto-tag.html" class="button">← Back to Auto Tag Project</a>
+
+</main>
+
+<footer>
+<p>© 2026 Joseph Peccarelli - Projects & Creations</p>
+<p>Turning ideas into projects and possibilities into reality.</p>
+</footer>
+
+<script src="auth.js"></script>
+</body>
+</html>
