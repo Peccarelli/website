@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shelf Counting Setup Guide | Joseph Peccarelli</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; background: #0b1120; color: #e5e7eb; line-height: 1.7; }
+header { background: #111827; padding: 20px 8%; border-bottom: 1px solid #263449; }
+nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
+.logo { font-size: 18px; font-weight: bold; color: white; }
+.logo span { display: block; font-size: 11px; color: #60a5fa; letter-spacing: 2px; }
+nav a { color: #cbd5e1; text-decoration: none; font-size: 14px; }
+nav a:hover { color: #60a5fa; }
+.hero { padding: 75px 8%; text-align: center; background: linear-gradient(135deg, #0b1120, #172338); }
+.eyebrow { color: #60a5fa; font-size: 12px; letter-spacing: 3px; font-weight: bold; }
+h1 { font-size: clamp(32px, 5vw, 48px); color: white; margin: 15px 0; }
+.hero p { max-width: 750px; margin: auto; color: #9ca3af; }
+.container { max-width: 1000px; margin: auto; padding: 60px 25px; }
+h2 { color: white; font-size: 25px; margin-bottom: 18px; }
+h3 { color: #60a5fa; margin: 25px 0 10px; }
+p { color: #cbd5e1; margin-bottom: 15px; }
+ul, ol { padding-left: 25px; color: #cbd5e1; margin-bottom: 20px; }
+li { margin-bottom: 10px; }
+.code-block { background: #111827; border: 1px solid #293b54; border-radius: 6px; padding: 16px; font-family: Consolas, Monaco, monospace; font-size: 14px; color: #e5e7eb; overflow-x: auto; margin: 15px 0 25px; }
+.info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin: 30px 0 50px; }
+.info-card { background: #172338; border: 1px solid #293b54; border-radius: 8px; padding: 25px; }
+.info-card h3 { margin-top: 0; }
+.status { display: inline-block; padding: 6px 14px; background: #172b46; color: #60a5fa; border-radius: 4px; font-size: 12px; letter-spacing: 1px; margin-top: 15px; }
+.button { display: inline-block; padding: 12px 24px; background: #2563eb; color: white; text-decoration: none; border-radius: 5px; margin-top: 20px; border: none; cursor: pointer; font-size: 15px; }
+.button:hover { background: #3b82f6; }
+footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64748b; font-size: 12px; border-top: 1px solid #263449; }
+@media (max-width: 600px) { header { padding: 15px 5%; } nav { justify-content: center; } .hero { padding: 55px 20px; } }
+.protected { display: none; }
+.login-prompt { display: none; background: #172338; border: 1px solid #293b54; border-radius: 8px; padding: 30px; text-align: center; margin: 40px 0; }
+.login-prompt a { color: #60a5fa; }
+.note { background: #172338; border-left: 4px solid #60a5fa; padding: 15px 20px; margin: 20px 0; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">JOSEPH PECCARELLI<span>PROJECTS & CREATIONS</span></div>
+<a href="projects.html">← Back to Shelf Counting</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="eyebrow">SETUP GUIDE</div>
+<h1>Shelf Counting Database</h1>
+<p>Instructions for installing and running the Python shelf counting tool on your own computer.</p>
+<span class="status">INTERNAL USE</span>
+</section>
+
+<main class="container">
+
+<!-- LOGIN PROMPT -->
+<div class="login-prompt">
+    <h2>Protected Content</h2>
+    <p>This setup guide is restricted. Please log in to view the instructions.</p>
+    <a href="login.html?return=shelf-counting-setup.html" class="button">Log In to Continue</a>
+</div>
+
+<!-- PROTECTED CONTENT -->
+<div class="protected">
+
+<section>
+<h2>Overview</h2>
+<p>This guide walks you through installing Python and the required libraries so you can run the Shelf Counting Database on a Windows or Mac laptop.</p>
+<p>The program is a desktop application. Once installed, you can open it locally and process Excel gondola files.</p>
+</section>
+
+<section>
+<h2>1. Install Python</h2>
+<p>Download and install Python 3.11 or newer from the official website:</p>
+<p><a href="https://www.python.org/downloads/" target="_blank" style="color: #60a5fa;">https://www.python.org/downloads/</a></p>
+<ul>
+<li><strong>Windows:</strong> During installation, check the box that says <em>“Add Python to PATH”</em>.</li>
+<li><strong>Mac:</strong> The official installer is recommended. You can also use Homebrew if you prefer.</li>
+</ul>
+<p>After installing, open a terminal (Command Prompt on Windows, Terminal on Mac) and verify:</p>
+<div class="code-block">python --version</div>
+<p>or</p>
+<div class="code-block">python3 --version</div>
+</section>
+
+<section>
+<h2>2. Download the Program</h2>
+<p>Download the latest files from the private repository or from the shared location provided by the team.</p>
+<p>You will need:</p>
+<ul>
+<li><code>shelf_counter.py</code></li>
+<li><code>requirements.txt</code></li>
+</ul>
+<p>Place both files in the same folder on your computer (example: <code>Documents/ShelfCounter</code>).</p>
+</section>
+
+<section>
+<h2>3. Install Dependencies</h2>
+<p>Open a terminal in the folder where you saved the files, then run:</p>
+<div class="code-block">pip install -r requirements.txt</div>
+<p>or, if that command is not found:</p>
+<div class="code-block">python -m pip install -r requirements.txt</div>
+<p>This installs the two required libraries: <strong>openpyxl</strong> (for Excel files) and <strong>colorama</strong> (for colored terminal output).</p>
+</section>
+
+<section>
+<h2>4. Run the Program</h2>
+<p>In the same terminal, start the application with:</p>
+<div class="code-block">python shelf_counter.py</div>
+<p>or</p>
+<div class="code-block">python3 shelf_counter.py</div>
+<p>A menu will appear. From there you can process an Excel gondola file, enter data manually, or compare two files.</p>
+</section>
+
+<section>
+<h2>5. Tips</h2>
+<ul>
+<li>Excel files must be in <code>.xlsx</code> format.</li>
+<li>The program looks for gondola labels in row 2 (example: <code>1A</code>, <code>2B</code>).</li>
+<li>Descriptions with footage (example: <code>Cereal - 8'</code>) are automatically detected.</li>
+<li>If a description is not recognized, the program will ask you to choose the closest match or skip it.</li>
+</ul>
+</section>
+
+<section>
+<h2>Troubleshooting</h2>
+<div class="note">
+<p><strong>pip: command not found</strong><br>
+Use <code>python -m pip</code> or <code>python3 -m pip</code> instead of just <code>pip</code>.</p>
+</div>
+<div class="note">
+<p><strong>externally-managed-environment error</strong><br>
+Create a virtual environment:</p>
+<div class="code-block">python3 -m venv venv<br>source venv/bin/activate   # Mac/Linux<br>venv\Scripts\activate      # Windows<br>pip install -r requirements.txt</div>
+</div>
+<div class="note">
+<p><strong>Tkinter errors on Mac</strong><br>
+Install Python from python.org rather than the system version, or install the tkinter package via your package manager.</p>
+</div>
+</section>
+
+<section>
+<h2>Need Help?</h2>
+<p>If you run into issues installing or running the program, contact the team lead with a screenshot of the error message.</p>
+</section>
+
+</div><!-- end protected -->
+
+<a href="projects.html" class="button">← Back to Shelf Counting Project</a>
+
+</main>
+
+<footer>
+<p>© 2026 Joseph Peccarelli - Projects & Creations</p>
+<p>Turning ideas into projects and possibilities into reality.</p>
+</footer>
+
+<script src="auth.js"></script>
+</body>
+</html>
