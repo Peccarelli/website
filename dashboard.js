@@ -61,7 +61,7 @@ if (!requireLogin()) {
   function row(result) {
     return '<div class="row"><div><div class="name">' + result.name +
       '</div><div class="tiny ' + tone(result.ok, result.detail) + '">' + result.detail +
-      (result.status ? " \u00b7 " + result.status : "") +
+      (result.status ? " · " + result.status : "") +
       '</div></div><div class="tiny muted">' + result.ms + " ms</div></div>";
   }
 
@@ -104,14 +104,14 @@ if (!requireLogin()) {
       const geoRes = await fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(city) + "&count=1&language=en&format=json");
       const geo = await geoRes.json();
       const hit = geo.results && geo.results[0];
-      if (!hit) { temp.textContent = "\u2014"; label.textContent = "Place not found"; return; }
+      if (!hit) { temp.textContent = "—"; label.textContent = "Place not found"; return; }
       const wxRes = await fetch("https://api.open-meteo.com/v1/forecast?latitude=" + hit.latitude + "&longitude=" + hit.longitude + "&current=temperature_2m,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph");
       const wx = await wxRes.json();
       const current = wx.current || {};
-      temp.textContent = Math.round(current.temperature_2m) + "\u00b0F";
-      label.textContent = weatherLabel(current.weather_code) + (current.wind_speed_10m != null ? " \u00b7 wind " + Math.round(current.wind_speed_10m) + " mph" : "");
+      temp.textContent = Math.round(current.temperature_2m) + "°F";
+      label.textContent = weatherLabel(current.weather_code) + (current.wind_speed_10m != null ? " · wind " + Math.round(current.wind_speed_10m) + " mph" : "");
     } catch (e) {
-      temp.textContent = "\u2014";
+      temp.textContent = "—";
       label.textContent = "Weather unavailable";
     }
   }
@@ -124,8 +124,8 @@ if (!requireLogin()) {
       if (!response.ok) throw new Error("missing");
       const data = await response.json();
       if (typeof data.temp_c === "number") {
-        document.getElementById("tempf").textContent = Math.round(data.temp_c * 9 / 5 + 32) + "\u00b0F";
-        document.getElementById("tempc").textContent = (Math.round(data.temp_c * 10) / 10) + "\u00b0C";
+        document.getElementById("tempf").textContent = Math.round(data.temp_c * 9 / 5 + 32) + "°F";
+        document.getElementById("tempc").textContent = (Math.round(data.temp_c * 10) / 10) + "°C";
         note.textContent = "Reported by the Pi.";
       } else {
         note.textContent = "Pi file is there, but it has no temperature yet.";
@@ -133,9 +133,9 @@ if (!requireLogin()) {
       const bits = [];
       if (typeof data.uptime_sec === "number") bits.push("Up " + (Math.round(data.uptime_sec / 360) / 10) + " h");
       if (typeof data.load1 === "number") bits.push("Load " + data.load1);
-      extra.textContent = bits.join(" \u00b7 ");
+      extra.textContent = bits.join(" · ");
     } catch (e) {
-      document.getElementById("tempf").textContent = "\u2014";
+      document.getElementById("tempf").textContent = "—";
       document.getElementById("tempc").textContent = "Not reporting";
       extra.textContent = "";
       note.textContent = "Online through the site. Temperature shows up after the Pi writes pi-status.json.";
@@ -157,7 +157,7 @@ if (!requireLogin()) {
         return '<div class="link"><a href="' + esc(item.href) + '" target="_blank" rel="noreferrer"><span>' +
           esc(item.label) + '</span><span class="tiny muted">' + esc(item.href) +
           '</span></a><button class="icon-btn" type="button" data-id="' + esc(item.id) + '" aria-label="Remove ' +
-          esc(item.label) + '">\u00d7</button></div>';
+          esc(item.label) + '">×</button></div>';
       }).join("");
     }).join("");
     root.querySelectorAll("button").forEach(function (button) {
@@ -183,13 +183,13 @@ if (!requireLogin()) {
     const conn = document.getElementById("conn");
     conn.textContent = connected ? "Connected" : "No connection";
     conn.className = connected ? "ok" : "bad";
-    document.getElementById("latency").textContent = (home ? home.ms : "\u2014") + " ms";
-    document.getElementById("speed").textContent = home ? speedWord(home.ms) : "\u2014";
+    document.getElementById("latency").textContent = (home ? home.ms : "—") + " ms";
+    document.getElementById("speed").textContent = home ? speedWord(home.ms) : "—";
     const all = pageResults.concat(gateResults);
     const okCount = all.filter(function (item) { return item.ok; }).length;
     const pageDown = pageResults.some(function (item) { return !item.ok; });
     const gateIssue = gateResults.some(function (item) { return !item.ok; });
-    summaryDetail.textContent = okCount + " of " + all.length + " checks ok \u00b7 " + new Date().toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    summaryDetail.textContent = okCount + " of " + all.length + " checks ok · " + new Date().toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
     if (pageDown) { summary.textContent = "Something is down"; summary.className = "bad"; }
     else if (gateIssue) { summary.textContent = "A download is not gated"; summary.className = "warn"; }
     else { summary.textContent = "Everything looks healthy"; summary.className = "ok"; }
