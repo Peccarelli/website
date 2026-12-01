@@ -23,8 +23,6 @@ body {
     line-height: 1.6;
 }
 
-/* Navigation */
-
 header {
     background: #111827;
     padding: 20px 8%;
@@ -70,8 +68,6 @@ nav a {
 nav a:hover {
     color: #60a5fa;
 }
-
-/* Main Introduction */
 
 .hero {
     min-height: 520px;
@@ -129,8 +125,6 @@ h1 {
     background: #3b82f6;
 }
 
-/* General Sections */
-
 section {
     padding: 75px 8%;
 }
@@ -149,8 +143,6 @@ section {
     margin: 0 auto 40px;
 }
 
-/* About Section */
-
 .about {
     background: #111827;
 }
@@ -161,8 +153,6 @@ section {
     color: #cbd5e1;
     text-align: center;
 }
-
-/* Projects */
 
 .projects {
     background: #0b1120;
@@ -212,8 +202,6 @@ section {
     letter-spacing: 1px;
 }
 
-/* Interests */
-
 .interests {
     background: #111827;
     text-align: center;
@@ -234,7 +222,14 @@ section {
     color: #cbd5e1;
 }
 
-/* Footer */
+a.interest-item {
+    text-decoration: none;
+    display: inline-block;
+}
+
+a.interest-item:hover {
+    color: #60a5fa;
+}
 
 footer {
     background: #080d18;
@@ -270,38 +265,27 @@ footer {
 }
 </style>
 </head>
-
 <body>
-
-<!-- NAVIGATION -->
-
 <header>
     <nav>
         <div class="logo">
             Joe's Home Server Project
         </div>
-
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#interests">Interests</a></li>
+            <li><a href="music.html">Music</a></li>
             <li><a href="dashboard.html">Dashboard</a></li>
         </ul>
     </nav>
 </header>
-
-<!-- HOME -->
-
 <section class="hero" id="home">
     <div class="hero-content">
-
         <div class="eyebrow">WELCOME TO MY WEBSITE</div>
-
         <h1>Joe's Home Server Project</h1>
-
         <h2>Projects & Creations</h2>
-
         <p>
             Turning ideas into projects and possibilities
             into reality.
@@ -309,91 +293,59 @@ footer {
             A place to explore my projects, share my ideas,
             and showcase the things I'm passionate about.
         </p>
-
         <a href="#projects" class="button">
             Explore My Projects
         </a>
-
     </div>
 </section>
-
-<!-- ABOUT -->
-
 <section class="about" id="about">
-
     <h2 class="section-title">About Me</h2>
-
     <p class="section-description">
         A little about who I am and what drives me.
     </p>
-
     <div class="about-content">
-
         <p>
             I'm someone who enjoys learning, exploring new ideas,
             solving problems, and finding creative ways to make
             things better.
         </p>
-
         <br>
-
         <p>
             My professional background includes retail operations,
             leadership, store support, and process improvement.
             I enjoy developing practical solutions that simplify
             everyday tasks and improve efficiency.
         </p>
-
         <br>
-
         <p>
             Outside of work, I enjoy music, drumming, technology,
             software development, and creative projects.
             I'm always interested in learning something new
             and turning ideas into something tangible.
         </p>
-
     </div>
-
 </section>
-
-<!-- PROJECTS -->
-
 <section class="projects" id="projects">
-
     <h2 class="section-title">Projects & Creations</h2>
-
     <p class="section-description">
         A collection of projects, ideas, and things
         I've been working on.
     </p>
-
-    
 <div class="project-grid">
-
-
 <div class="project-card">
-
     <div class="icon">📊</div>
-
     <h3>Shelf Counting Database</h3>
-
     <p>
         A custom Python application designed to simplify
         shelf counting, organize data, calculate totals,
         and compare store layouts.
     </p>
-
     <span class="status">SOFTWARE DEVELOPMENT</span>
-
     <br><br>
-
     <a href="projects.html" class="button">
         View Project →
     </a>
-
 </div>
-
     <div class="project-card">
         <div class="icon">🏷️</div>
         <h3>Auto Tag Creator</h3>
@@ -402,14 +354,11 @@ footer {
             automates tag creation in a sign shop system.
         </p>
         <span class="status">SOFTWARE DEVELOPMENT</span>
-
         <br><br>
-
         <a href="auto-tag.html" class="button">
             View Project →
         </a>
     </div>
-
     <div class="project-card">
         <div class="icon">📋</div>
         <h3>Store Visitation Oversight</h3>
@@ -419,14 +368,11 @@ footer {
             locations needing attention.
         </p>
         <span class="status">PROCESS IMPROVEMENT</span>
-
         <br><br>
-
         <a href="store-visitation.html" class="button">
             View Project →
         </a>
     </div>
-
     <div class="project-card">
         <div class="icon">🍓</div>
         <h3>Raspberry Pi Projects</h3>
@@ -436,14 +382,11 @@ footer {
             creative technology projects.
         </p>
         <span class="status">HARDWARE & TECHNOLOGY</span>
-
         <br><br>
-
         <a href="raspberry-pi.html" class="button">
             View Project →
         </a>
     </div>
-
     <div class="project-card">
         <div class="icon">🏠</div>
         <h3>Home Automation</h3>
@@ -453,14 +396,11 @@ footer {
             make everyday life more convenient.
         </p>
         <span class="status">SMART HOME TECHNOLOGY</span>
-
         <br><br>
-
         <a href="home-automation.html" class="button">
             View Project →
         </a>
     </div>
-
     <div class="project-card">
         <div class="icon">💡</div>
         <h3>Future Projects</h3>
@@ -470,53 +410,32 @@ footer {
             explored or developed.
         </p>
         <span class="status">COMING SOON</span>
-
         <br><br>
-
         <a href="future-projects.html" class="button">
             View Project →
         </a>
     </div>
-
 </div>
-
-       
 </section>
-
-<!-- INTERESTS -->
-
 <section class="interests" id="interests">
-
     <h2 class="section-title">Beyond the Projects</h2>
-
     <p class="section-description">
         A few things that keep me curious, creative,
         and inspired.
     </p>
-
     <div class="interest-list">
-
-        <div class="interest-item">🎵 Music</div>
+        <a class="interest-item" href="music.html">🎵 Music</a>
         <div class="interest-item">🥁 Drumming</div>
         <div class="interest-item">💻 Technology</div>
         <div class="interest-item">⚙️ Software Development</div>
         <div class="interest-item">💡 Creativity & Problem Solving</div>
-
     </div>
-
 </section>
-
-<!-- FOOTER -->
-
 <footer>
-
     <p>
         © 2026 Joe's Home Server Project
     </p>
-
     <p>Turning ideas into projects and possibilities into reality.</p>
-
 </footer>
-
 </body>
 </html>
