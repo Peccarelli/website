@@ -779,7 +779,7 @@ def print_header():
 
     print(
         header_line(
-            "By Joseph Peccarelli"
+            "By Joe's Home Server Project"
         )
     )
 
