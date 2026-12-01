@@ -199,7 +199,7 @@ def print_header():
     title_lines = [
         "Jacksonville Division Merchandiser",
         "Auto Tag Creator",
-        "Created by Joseph Peccarelli",
+        "Created by Joe's Home Server Project",
     ]
 
     title_width = 78
