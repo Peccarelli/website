@@ -1,0 +1,73 @@
+/* Shared site theme: Joe's Home Server Project */
+:root {
+  --site-bg:#0b1220; --site-panel:#111c2d; --site-panel-2:#172438;
+  --site-line:rgba(148,163,184,.17); --site-text:#e8eef7; --site-muted:#aab8ca;
+  --site-blue:#83b7f4; --site-blue-strong:#477fbd;
+}
+html { scroll-behavior:smooth; scroll-padding-top:90px; }
+body {
+  font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif !important;
+  background:var(--site-bg) !important; color:var(--site-text) !important;
+  line-height:1.7 !important; -webkit-font-smoothing:antialiased;
+}
+header {
+  background:rgba(11,18,32,.91) !important; border-bottom:1px solid var(--site-line) !important;
+  backdrop-filter:blur(15px); -webkit-backdrop-filter:blur(15px);
+}
+nav { gap:16px; }
+.logo { color:#f7f9fc !important; }
+.logo span { color:var(--site-blue) !important; }
+nav a { color:#c1cddd !important; transition:color .2s,background .2s; }
+nav a:hover { color:white !important; background:rgba(255,255,255,.06); }
+.hero {
+  position:relative; isolation:isolate; overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(8,15,27,.92),rgba(8,15,27,.78) 52%,rgba(8,15,27,.9)),
+    url("https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=2000&q=85&auto=format&fit=crop") center 48%/cover no-repeat !important;
+  border-bottom:1px solid var(--site-line);
+}
+.hero .eyebrow { color:var(--site-blue) !important; letter-spacing:2.5px; }
+.hero h1,h1 { color:#f8fafc !important; }
+.hero p { color:#c2cede !important; }
+h2 { color:#f2f6fb !important; }
+h3 { color:var(--site-blue) !important; }
+p,li { color:#bdc9d9; }
+.container,.content,.main-content { color:var(--site-text); }
+section:not(.hero) { border-color:var(--site-line); }
+.info-card,.tool-box,.note,.login-prompt,.card,.panel,.feature-card {
+  background:linear-gradient(150deg,rgba(27,42,64,.96),rgba(17,28,45,.98)) !important;
+  border:1px solid var(--site-line) !important; border-radius:11px !important;
+  box-shadow:0 12px 32px rgba(0,0,0,.12);
+}
+.info-card,.tool-box,.feature-card { transition:transform .22s,border-color .22s,box-shadow .22s; }
+.info-card:hover,.feature-card:hover { transform:translateY(-3px); border-color:rgba(131,183,244,.38) !important; }
+.status {
+  color:var(--site-blue) !important; background:rgba(91,153,226,.13) !important;
+  border:1px solid rgba(131,183,244,.2); border-radius:30px !important;
+}
+.button,.download-btn,.btn {
+  color:#f8fbff !important; background:linear-gradient(135deg,#477fbd,#356ba9) !important;
+  border:1px solid rgba(169,207,249,.22) !important; border-radius:7px !important;
+  box-shadow:0 8px 22px rgba(40,94,153,.17); transition:transform .2s,box-shadow .2s,filter .2s;
+}
+.button:hover,.download-btn:hover,.btn:hover { filter:brightness(1.12); transform:translateY(-2px); }
+input,select,textarea {
+  color:var(--site-text) !important; background:#0c1728 !important;
+  border:1px solid rgba(148,163,184,.24) !important; border-radius:8px !important;
+}
+input:focus,select:focus,textarea:focus { outline:2px solid rgba(131,183,244,.5); outline-offset:1px; }
+.code-block,pre,code {
+  background:#080f1b; color:#dce9f8; border-color:rgba(148,163,184,.2);
+}
+footer { background:#080e18 !important; color:#8290a4 !important; border-top:1px solid var(--site-line) !important; }
+footer p { color:inherit !important; }
+a:focus-visible,button:focus-visible { outline:2px solid var(--site-blue); outline-offset:3px; }
+@media(max-width:700px) {
+  header { padding-left:5% !important; padding-right:5% !important; }
+  nav { justify-content:center; flex-wrap:wrap; }
+  .hero { padding-top:58px !important; padding-bottom:58px !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { transition-duration:.01ms !important; }
+}
