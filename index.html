@@ -3,264 +3,367 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Joe's Home Server Project</title>
-
+<meta name="theme-color" content="#101827">
+<meta name="description" content="Explore Joe's projects and creations in technology, software development, home automation, music, and more.">
+<title>Joe's Projects & Creations</title>
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+:root {
+    color-scheme: dark;
+    --page: #0b1220;
+    --surface: #111c2d;
+    --surface-raised: #172438;
+    --surface-soft: #1b2a40;
+    --line: rgba(148, 163, 184, .16);
+    --text: #e8eef7;
+    --muted: #a5b2c5;
+    --subtle: #78879d;
+    --accent: #83b7f4;
+    --accent-strong: #4f91df;
+    --accent-wash: rgba(91, 153, 226, .12);
+    --shadow: 0 22px 60px rgba(0, 0, 0, .22);
 }
-
-html {
-    scroll-behavior: smooth;
-}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 92px; }
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #0b1120;
-    color: #e5e7eb;
-    line-height: 1.6;
+    font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--page);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
 }
-
+a { color: inherit; }
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 5px;
+}
 header {
-    background: #111827;
-    padding: 20px 8%;
-    border-bottom: 1px solid #263449;
     position: sticky;
     top: 0;
     z-index: 100;
+    padding: 17px 7%;
+    background: rgba(11, 18, 32, .88);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
 }
-
 nav {
+    max-width: 1320px;
+    margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
+    gap: 24px;
 }
-
 .logo {
-    font-size: 18px;
-    font-weight: bold;
-    color: white;
+    color: #f7f9fc;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -.3px;
+    line-height: 1.3;
+    white-space: nowrap;
 }
-
 .logo span {
     display: block;
-    font-size: 11px;
-    color: #60a5fa;
-    letter-spacing: 2px;
+    margin-top: 5px;
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
 }
-
 nav ul {
     display: flex;
+    align-items: center;
+    gap: 7px;
     list-style: none;
-    gap: 25px;
 }
-
 nav a {
-    color: #cbd5e1;
+    display: inline-block;
+    padding: 9px 12px;
+    color: #b8c4d5;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 7px;
+    transition: color .2s ease, background .2s ease;
 }
-
-nav a:hover {
-    color: #60a5fa;
-}
-
+nav a:hover { color: #fff; background: rgba(255, 255, 255, .06); }
 .hero {
-    min-height: 520px;
+    position: relative;
+    isolation: isolate;
+    min-height: 590px;
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
+    padding: 100px 7% 112px;
     text-align: center;
-    padding: 80px 20px;
-    background: linear-gradient(135deg, #0b1120, #172338);
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(75, 125, 190, .19), transparent 52%),
+        linear-gradient(145deg, #101b2c 0%, #0b1220 62%, #101b2c 100%);
 }
-
-.hero-content {
-    max-width: 850px;
+.hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    opacity: .22;
+    background-image: linear-gradient(rgba(148, 163, 184, .12) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(148, 163, 184, .12) 1px, transparent 1px);
+    background-size: 58px 58px;
+    mask-image: linear-gradient(to bottom, black, transparent 88%);
 }
-
+.hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 520px;
+    height: 520px;
+    right: -210px;
+    bottom: -340px;
+    border: 1px solid rgba(131, 183, 244, .18);
+    border-radius: 50%;
+    box-shadow: 0 0 0 55px rgba(131, 183, 244, .025), 0 0 0 110px rgba(131, 183, 244, .02);
+}
+.hero-content { max-width: 850px; }
+.eyebrow, .section-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.6px;
+    text-transform: uppercase;
+}
 .eyebrow {
-    color: #60a5fa;
-    letter-spacing: 3px;
-    font-size: 12px;
-    font-weight: bold;
+    padding: 8px 13px;
+    border: 1px solid rgba(131, 183, 244, .24);
+    border-radius: 30px;
+    background: rgba(131, 183, 244, .07);
 }
-
+.eyebrow::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 12px rgba(131, 183, 244, .75);
+}
 h1 {
-    font-size: clamp(38px, 6vw, 64px);
-    color: white;
-    margin: 15px 0;
+    margin: 25px 0 8px;
+    color: #f8fafc;
+    font-size: clamp(39px, 6.2vw, 68px);
+    line-height: 1.12;
+    letter-spacing: -2.4px;
+    font-weight: 750;
 }
-
 .hero h2 {
-    font-size: clamp(18px, 3vw, 25px);
-    color: #60a5fa;
-    font-weight: normal;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
+    color: var(--accent);
+    font-size: clamp(19px, 2.7vw, 25px);
+    font-weight: 500;
+    letter-spacing: .2px;
 }
-
 .hero p {
-    color: #9ca3af;
-    font-size: 17px;
     max-width: 650px;
     margin: auto;
+    color: #aebbd0;
+    font-size: 16px;
+    line-height: 1.9;
 }
-
 .button {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
     margin-top: 30px;
-    padding: 12px 25px;
-    background: #2563eb;
-    color: white;
+    padding: 12px 21px;
+    color: #f8fbff;
+    background: linear-gradient(135deg, #477fbd, #356ba9);
+    border: 1px solid rgba(169, 207, 249, .24);
+    border-radius: 7px;
+    box-shadow: 0 8px 24px rgba(40, 94, 153, .2);
     text-decoration: none;
-    border-radius: 5px;
-    transition: 0.2s;
+    font-size: 13px;
+    font-weight: 700;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
 }
-
 .button:hover {
-    background: #3b82f6;
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #568fce, #407bb9);
+    box-shadow: 0 12px 28px rgba(40, 94, 153, .3);
 }
-
-section {
-    padding: 75px 8%;
-}
-
+section { padding: 88px 7%; }
+.section-inner { max-width: 1160px; margin: auto; }
+.section-heading { margin-bottom: 42px; text-align: center; }
+.section-kicker { margin-bottom: 10px; font-size: 10px; letter-spacing: 2.2px; }
 .section-title {
-    text-align: center;
-    font-size: 30px;
-    color: white;
-    margin-bottom: 15px;
+    color: #f4f7fb;
+    font-size: clamp(27px, 4vw, 35px);
+    line-height: 1.25;
+    letter-spacing: -.8px;
 }
-
 .section-description {
-    text-align: center;
-    color: #9ca3af;
     max-width: 650px;
-    margin: 0 auto 40px;
+    margin: 13px auto 0;
+    color: var(--muted);
+    font-size: 14px;
 }
-
 .about {
-    background: #111827;
+    position: relative;
+    background: linear-gradient(180deg, #111c2d, #101a2a);
+    border-top: 1px solid rgba(255, 255, 255, .025);
+    border-bottom: 1px solid rgba(255, 255, 255, .025);
 }
-
 .about-content {
     max-width: 850px;
     margin: auto;
-    color: #cbd5e1;
+    padding: 32px 38px;
+    color: #bdc9d9;
     text-align: center;
+    font-size: 15px;
+    line-height: 1.9;
+    background: rgba(255, 255, 255, .025);
+    border: 1px solid var(--line);
+    border-radius: 12px;
 }
-
-.projects {
-    background: #0b1120;
-}
-
+.about-content p + p { margin-top: 17px; }
+.projects { background: var(--page); }
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 25px;
-    max-width: 1100px;
-    margin: auto;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
 }
-
 .project-card {
-    background: #172338;
-    padding: 30px;
-    border: 1px solid #293b54;
-    border-radius: 8px;
-    transition: 0.2s;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 310px;
+    padding: 27px;
+    overflow: hidden;
+    background: linear-gradient(150deg, rgba(27, 42, 64, .96), rgba(17, 28, 45, .98));
+    border: 1px solid rgba(148, 163, 184, .15);
+    border-radius: 11px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .12);
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
 }
-
+.project-card::after {
+    content: "";
+    position: absolute;
+    top: -65px;
+    right: -65px;
+    width: 150px;
+    height: 150px;
+    border: 1px solid rgba(131, 183, 244, .09);
+    border-radius: 50%;
+    box-shadow: 0 0 0 22px rgba(131, 183, 244, .025), 0 0 0 44px rgba(131, 183, 244, .018);
+    pointer-events: none;
+}
 .project-card:hover {
     transform: translateY(-5px);
-    border-color: #60a5fa;
+    border-color: rgba(131, 183, 244, .42);
+    box-shadow: var(--shadow);
 }
-
 .project-card .icon {
-    font-size: 30px;
-    margin-bottom: 15px;
+    display: grid;
+    place-items: center;
+    width: 53px;
+    height: 53px;
+    margin-bottom: 21px;
+    color: #c5def9;
+    font-size: 25px;
+    background: linear-gradient(145deg, rgba(93, 151, 214, .23), rgba(93, 151, 214, .07));
+    border: 1px solid rgba(131, 183, 244, .2);
+    border-radius: 10px;
 }
-
 .project-card h3 {
-    color: white;
-    margin-bottom: 12px;
+    margin-bottom: 9px;
+    color: #f1f5fa;
+    font-size: 18px;
+    letter-spacing: -.2px;
 }
-
 .project-card p {
-    color: #9ca3af;
-    font-size: 14px;
+    color: #aab8ca;
+    font-size: 13px;
+    line-height: 1.8;
 }
-
 .status {
     display: inline-block;
-    margin-top: 20px;
-    font-size: 11px;
-    color: #60a5fa;
-    letter-spacing: 1px;
+    margin-top: 19px;
+    color: var(--accent);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.35px;
 }
-
+.project-card .button { margin-top: auto; padding: 9px 14px; font-size: 12px; }
 .interests {
-    background: #111827;
+    background:
+        radial-gradient(ellipse at 50% 100%, rgba(74, 121, 180, .09), transparent 55%),
+        #111c2d;
+    border-top: 1px solid var(--line);
     text-align: center;
 }
-
 .interest-list {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 30px;
+    gap: 12px;
+    margin-top: 32px;
 }
-
 .interest-item {
-    background: #1e293b;
-    padding: 15px 25px;
-    border-radius: 6px;
-    color: #cbd5e1;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 18px;
+    color: #c3cfdf;
+    background: rgba(255, 255, 255, .035);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    font-size: 13px;
+    transition: color .2s ease, border-color .2s ease, background .2s ease, transform .2s ease;
 }
-
-a.interest-item {
-    text-decoration: none;
-    display: inline-block;
+a.interest-item { text-decoration: none; }
+a.interest-item:hover, .interest-item:hover {
+    color: #f5f9ff;
+    background: var(--accent-wash);
+    border-color: rgba(131, 183, 244, .35);
+    transform: translateY(-2px);
 }
-
-a.interest-item:hover {
-    color: #60a5fa;
-}
-
 footer {
-    background: #080d18;
-    padding: 30px 20px;
+    padding: 31px 20px;
+    color: #8290a4;
+    background: #080e18;
+    border-top: 1px solid var(--line);
     text-align: center;
-    color: #64748b;
-    font-size: 12px;
-    border-top: 1px solid #263449;
+    font-size: 11px;
 }
-
-@media (max-width: 600px) {
-    header {
-        padding: 15px 5%;
-    }
-
-    nav {
-        justify-content: center;
-    }
-
-    nav ul {
-        gap: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    section {
-        padding: 55px 6%;
-    }
-
-    .hero {
-        min-height: 450px;
+footer p + p { margin-top: 5px; color: #64748b; }
+@media (max-width: 760px) {
+    header { padding: 14px 5%; }
+    nav { flex-direction: column; gap: 12px; }
+    nav ul { justify-content: center; flex-wrap: wrap; gap: 2px; }
+    nav a { padding: 8px 9px; font-size: 12px; }
+    .hero { min-height: 520px; padding: 78px 6%; }
+    h1 { letter-spacing: -1.5px; }
+    section { padding: 70px 6%; }
+    .about-content { padding: 25px 22px; }
+}
+@media (max-width: 420px) {
+    .logo { font-size: 15px; }
+    nav ul { gap: 0; }
+    nav a { padding: 7px 8px; }
+    .hero { min-height: 490px; }
+    .project-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
     }
 }
 </style>
@@ -270,6 +373,7 @@ footer {
     <nav>
         <div class="logo">
             Joe's Home Server Project
+            <span>Projects &amp; Creations</span>
         </div>
         <ul>
             <li><a href="#home">Home</a></li>
@@ -281,160 +385,150 @@ footer {
         </ul>
     </nav>
 </header>
+<main>
 <section class="hero" id="home">
     <div class="hero-content">
-        <div class="eyebrow">WELCOME TO MY WEBSITE</div>
+        <div class="eyebrow">Welcome to my website</div>
         <h1>Joe's Home Server Project</h1>
-        <h2>Projects & Creations</h2>
+        <h2>Projects &amp; Creations</h2>
         <p>
-            Turning ideas into projects and possibilities
-            into reality.
+            Turning ideas into projects and possibilities into reality.
             <br><br>
             A place to explore my projects, share my ideas,
             and showcase the things I'm passionate about.
         </p>
-        <a href="#projects" class="button">
-            Explore My Projects
-        </a>
+        <a href="#projects" class="button">Explore My Projects <span aria-hidden="true">→</span></a>
     </div>
 </section>
 <section class="about" id="about">
-    <h2 class="section-title">About Me</h2>
-    <p class="section-description">
-        A little about who I am and what drives me.
-    </p>
-    <div class="about-content">
-        <p>
-            I'm someone who enjoys learning, exploring new ideas,
-            solving problems, and finding creative ways to make
-            things better.
-        </p>
-        <br>
-        <p>
-            My professional background includes retail operations,
-            leadership, store support, and process improvement.
-            I enjoy developing practical solutions that simplify
-            everyday tasks and improve efficiency.
-        </p>
-        <br>
-        <p>
-            Outside of work, I enjoy music, drumming, technology,
-            software development, and creative projects.
-            I'm always interested in learning something new
-            and turning ideas into something tangible.
-        </p>
+    <div class="section-inner">
+        <div class="section-heading">
+            <div class="section-kicker">A little introduction</div>
+            <h2 class="section-title">About Me</h2>
+            <p class="section-description">A little about who I am and what drives me.</p>
+        </div>
+        <div class="about-content">
+            <p>
+                I'm someone who enjoys learning, exploring new ideas,
+                solving problems, and finding creative ways to make
+                things better.
+            </p>
+            <p>
+                My professional background includes retail operations,
+                leadership, store support, and process improvement.
+                I enjoy developing practical solutions that simplify
+                everyday tasks and improve efficiency.
+            </p>
+            <p>
+                Outside of work, I enjoy music, drumming, technology,
+                software development, and creative projects.
+                I'm always interested in learning something new
+                and turning ideas into something tangible.
+            </p>
+        </div>
     </div>
 </section>
 <section class="projects" id="projects">
-    <h2 class="section-title">Projects & Creations</h2>
-    <p class="section-description">
-        A collection of projects, ideas, and things
-        I've been working on.
-    </p>
-<div class="project-grid">
-<div class="project-card">
-    <div class="icon">📊</div>
-    <h3>Shelf Counting Database</h3>
-    <p>
-        A custom Python application designed to simplify
-        shelf counting, organize data, calculate totals,
-        and compare store layouts.
-    </p>
-    <span class="status">SOFTWARE DEVELOPMENT</span>
-    <br><br>
-    <a href="projects.html" class="button">
-        View Project →
-    </a>
-</div>
-    <div class="project-card">
-        <div class="icon">🏷️</div>
-        <h3>Auto Tag Creator</h3>
-        <p>
-            Extracts item codes from planogram PDFs and
-            automates tag creation in a sign shop system.
-        </p>
-        <span class="status">SOFTWARE DEVELOPMENT</span>
-        <br><br>
-        <a href="auto-tag.html" class="button">
-            View Project →
-        </a>
+    <div class="section-inner">
+        <div class="section-heading">
+            <div class="section-kicker">What I'm working on</div>
+            <h2 class="section-title">Projects &amp; Creations</h2>
+            <p class="section-description">
+                A collection of projects, ideas, and things
+                I've been working on.
+            </p>
+        </div>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="icon" aria-hidden="true">📊</div>
+                <h3>Shelf Counting Database</h3>
+                <p>
+                    A custom Python application designed to simplify
+                    shelf counting, organize data, calculate totals,
+                    and compare store layouts.
+                </p>
+                <span class="status">SOFTWARE DEVELOPMENT</span>
+                <a href="projects.html" class="button">View Project <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="project-card">
+                <div class="icon" aria-hidden="true">🏷️</div>
+                <h3>Auto Tag Creator</h3>
+                <p>
+                    Extracts item codes from planogram PDFs and
+                    automates tag creation in a sign shop system.
+                </p>
+                <span class="status">SOFTWARE DEVELOPMENT</span>
+                <a href="auto-tag.html" class="button">View Project <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="project-card">
+                <div class="icon" aria-hidden="true">📋</div>
+                <h3>Store Visitation Oversight</h3>
+                <p>
+                    A project focused on tracking store visits,
+                    organizing visitation history, and identifying
+                    locations needing attention.
+                </p>
+                <span class="status">PROCESS IMPROVEMENT</span>
+                <a href="store-visitation.html" class="button">View Project <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="project-card">
+                <div class="icon" aria-hidden="true">🍓</div>
+                <h3>Raspberry Pi Projects</h3>
+                <p>
+                    Exploring small computing platforms, hardware
+                    experiments, custom applications, and
+                    creative technology projects.
+                </p>
+                <span class="status">HARDWARE &amp; TECHNOLOGY</span>
+                <a href="raspberry-pi.html" class="button">View Project <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="project-card">
+                <div class="icon" aria-hidden="true">🏠</div>
+                <h3>Home Automation</h3>
+                <p>
+                    Exploring smart home technology, connected
+                    devices, automation routines, and ways to
+                    make everyday life more convenient.
+                </p>
+                <span class="status">SMART HOME TECHNOLOGY</span>
+                <a href="home-automation.html" class="button">View Project <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="project-card">
+                <div class="icon" aria-hidden="true">💡</div>
+                <h3>Future Projects</h3>
+                <p>
+                    New ideas, experiments, applications,
+                    and creative concepts currently being
+                    explored or developed.
+                </p>
+                <span class="status">COMING SOON</span>
+                <a href="future-projects.html" class="button">View Project <span aria-hidden="true">→</span></a>
+            </div>
+        </div>
     </div>
-    <div class="project-card">
-        <div class="icon">📋</div>
-        <h3>Store Visitation Oversight</h3>
-        <p>
-            A project focused on tracking store visits,
-            organizing visitation history, and identifying
-            locations needing attention.
-        </p>
-        <span class="status">PROCESS IMPROVEMENT</span>
-        <br><br>
-        <a href="store-visitation.html" class="button">
-            View Project →
-        </a>
-    </div>
-    <div class="project-card">
-        <div class="icon">🍓</div>
-        <h3>Raspberry Pi Projects</h3>
-        <p>
-            Exploring small computing platforms, hardware
-            experiments, custom applications, and
-            creative technology projects.
-        </p>
-        <span class="status">HARDWARE & TECHNOLOGY</span>
-        <br><br>
-        <a href="raspberry-pi.html" class="button">
-            View Project →
-        </a>
-    </div>
-    <div class="project-card">
-        <div class="icon">🏠</div>
-        <h3>Home Automation</h3>
-        <p>
-            Exploring smart home technology, connected
-            devices, automation routines, and ways to
-            make everyday life more convenient.
-        </p>
-        <span class="status">SMART HOME TECHNOLOGY</span>
-        <br><br>
-        <a href="home-automation.html" class="button">
-            View Project →
-        </a>
-    </div>
-    <div class="project-card">
-        <div class="icon">💡</div>
-        <h3>Future Projects</h3>
-        <p>
-            New ideas, experiments, applications,
-            and creative concepts currently being
-            explored or developed.
-        </p>
-        <span class="status">COMING SOON</span>
-        <br><br>
-        <a href="future-projects.html" class="button">
-            View Project →
-        </a>
-    </div>
-</div>
 </section>
 <section class="interests" id="interests">
-    <h2 class="section-title">Beyond the Projects</h2>
-    <p class="section-description">
-        A few things that keep me curious, creative,
-        and inspired.
-    </p>
-    <div class="interest-list">
-        <a class="interest-item" href="music.html">🎵 Music</a>
-        <div class="interest-item">🥁 Drumming</div>
-        <div class="interest-item">💻 Technology</div>
-        <div class="interest-item">⚙️ Software Development</div>
-        <div class="interest-item">💡 Creativity & Problem Solving</div>
+    <div class="section-inner">
+        <div class="section-heading">
+            <div class="section-kicker">Outside the workbench</div>
+            <h2 class="section-title">Beyond the Projects</h2>
+            <p class="section-description">
+                A few things that keep me curious, creative,
+                and inspired.
+            </p>
+        </div>
+        <div class="interest-list">
+            <a class="interest-item" href="music.html">🎵 Music</a>
+            <div class="interest-item">🥁 Drumming</div>
+            <div class="interest-item">💻 Technology</div>
+            <div class="interest-item">⚙️ Software Development</div>
+            <div class="interest-item">💡 Creativity &amp; Problem Solving</div>
+        </div>
     </div>
 </section>
+</main>
 <footer>
-    <p>
-        © 2026 Joe's Home Server Project
-    </p>
+    <p>© 2026 Joe's Home Server Project</p>
     <p>Turning ideas into projects and possibilities into reality.</p>
 </footer>
 </body>
