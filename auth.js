@@ -20,6 +20,17 @@ function logout() {
     sessionStorage.removeItem(AUTH_KEY);
 }
 
+// Only allow a bare page name (like "projects.html") as a post-login destination.
+// Anything with a slash, colon, or leading dot (other sites, javascript: URLs,
+// "../" paths) falls back to the homepage.
+function getSafeReturnPage(raw) {
+    const fallback = "index.html";
+    if (typeof raw !== "string") return fallback;
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(raw)) return fallback;
+    if (raw === "login.html") return fallback;
+    return raw;
+}
+
 function requireLogin() {
     if (!isLoggedIn()) {
         // Redirect to login, preserving the current page so we can return after login

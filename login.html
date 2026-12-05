@@ -156,8 +156,7 @@ footer {
     // If already logged in, go back to where they came from
     if (isLoggedIn()) {
         const params = new URLSearchParams(window.location.search);
-        const returnPage = params.get("return") || "index.html";
-        window.location.href = returnPage;
+        window.location.href = getSafeReturnPage(params.get("return"));
     }
 
     document.getElementById("loginForm").addEventListener("submit", function(e) {
@@ -166,8 +165,7 @@ footer {
 
         if (login(password)) {
             const params = new URLSearchParams(window.location.search);
-            const returnPage = params.get("return") || "index.html";
-            window.location.href = returnPage;
+            window.location.href = getSafeReturnPage(params.get("return"));
         } else {
             document.getElementById("errorMsg").style.display = "block";
             document.getElementById("password").value = "";
