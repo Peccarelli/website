@@ -23,7 +23,7 @@ nav a:hover { color:white !important; background:rgba(255,255,255,.06); }
   position:relative; isolation:isolate; overflow:hidden;
   background:
     linear-gradient(90deg,rgba(8,15,27,.92),rgba(8,15,27,.78) 52%,rgba(8,15,27,.9)),
-    url("https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=2000&q=85&auto=format&fit=crop") center 48%/cover no-repeat !important;
+    url("images/hero.jpg") center 48%/cover no-repeat !important;
   border-bottom:1px solid var(--site-line);
 }
 .hero .eyebrow { color:var(--site-blue) !important; letter-spacing:2.5px; }
