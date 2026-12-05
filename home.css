@@ -17,15 +17,9 @@
     --shadow: 0 22px 60px rgba(0, 0, 0, .22);
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 92px; }
 body {
-    font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
-    background: var(--page);
-    color: var(--text);
-    line-height: 1.7;
     -webkit-font-smoothing: antialiased;
 }
-a { color: inherit; }
 a:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 4px;
@@ -36,9 +30,6 @@ header {
     top: 0;
     z-index: 100;
     padding: 17px 7%;
-    background: rgba(11, 18, 32, .88);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
 }
 nav {
@@ -47,11 +38,8 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 24px;
 }
 .logo {
-    color: #f7f9fc;
-    font-size: 16px;
     font-weight: 700;
     letter-spacing: -.3px;
     line-height: 1.3;
@@ -60,7 +48,6 @@ nav {
 .logo span {
     display: block;
     margin-top: 5px;
-    color: var(--accent);
     font-size: 10px;
     font-weight: 600;
     letter-spacing: 2.4px;
@@ -75,7 +62,6 @@ nav ul {
 nav a {
     display: inline-block;
     padding: 9px 12px;
-    color: #b8c4d5;
     text-decoration: none;
     font-size: 13px;
     font-weight: 600;
@@ -84,19 +70,12 @@ nav a {
 }
 nav a:hover { color: #fff; background: rgba(255, 255, 255, .06); }
 .hero {
-    position: relative;
-    isolation: isolate;
     min-height: 590px;
     display: flex;
     align-items: center;
     justify-content: center;
-    overflow: hidden;
     padding: 100px 7% 112px;
     text-align: center;
-    background:
-        linear-gradient(90deg, rgba(8, 15, 27, .91) 0%, rgba(8, 15, 27, .78) 52%, rgba(8, 15, 27, .88) 100%),
-        url("images/hero.jpg") center 48% / cover no-repeat,
-        #0b1220;
 }
 .hero::before {
     content: "";
@@ -129,7 +108,6 @@ nav a:hover { color: #fff; background: rgba(255, 255, 255, .06); }
     color: var(--accent);
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 2.6px;
     text-transform: uppercase;
 }
 .eyebrow {
@@ -148,7 +126,6 @@ nav a:hover { color: #fff; background: rgba(255, 255, 255, .06); }
 }
 h1 {
     margin: 25px 0 8px;
-    color: #f8fafc;
     font-size: clamp(39px, 6.2vw, 68px);
     line-height: 1.12;
     letter-spacing: -2.4px;
@@ -156,7 +133,6 @@ h1 {
 }
 .hero h2 {
     margin-bottom: 22px;
-    color: var(--accent);
     font-size: clamp(19px, 2.7vw, 25px);
     font-weight: 500;
     letter-spacing: .2px;
@@ -164,8 +140,6 @@ h1 {
 .hero p {
     max-width: 650px;
     margin: auto;
-    color: #aebbd0;
-    font-size: 16px;
     line-height: 1.9;
 }
 .button {
@@ -175,11 +149,6 @@ h1 {
     gap: 10px;
     margin-top: 30px;
     padding: 12px 21px;
-    color: #f8fbff;
-    background: linear-gradient(135deg, #477fbd, #356ba9);
-    border: 1px solid rgba(169, 207, 249, .24);
-    border-radius: 7px;
-    box-shadow: 0 8px 24px rgba(40, 94, 153, .2);
     text-decoration: none;
     font-size: 13px;
     font-weight: 700;
@@ -195,7 +164,6 @@ section { padding: 88px 7%; }
 .section-heading { margin-bottom: 42px; text-align: center; }
 .section-kicker { margin-bottom: 10px; font-size: 10px; letter-spacing: 2.2px; }
 .section-title {
-    color: #f4f7fb;
     font-size: clamp(27px, 4vw, 35px);
     line-height: 1.25;
     letter-spacing: -.8px;
@@ -313,7 +281,6 @@ section { padding: 88px 7%; }
 }
 .project-card h3 {
     margin-bottom: 9px;
-    color: #f1f5fa;
     font-size: 18px;
     letter-spacing: -.2px;
 }
@@ -323,9 +290,7 @@ section { padding: 88px 7%; }
     line-height: 1.8;
 }
 .status {
-    display: inline-block;
     margin-top: 19px;
-    color: var(--accent);
     font-size: 9px;
     font-weight: 700;
     letter-spacing: 1.35px;
@@ -367,16 +332,13 @@ a.interest-item:hover, .interest-item:hover {
 }
 footer {
     padding: 31px 20px;
-    color: #8290a4;
-    background: #080e18;
-    border-top: 1px solid var(--line);
     text-align: center;
     font-size: 11px;
 }
-footer p + p { margin-top: 5px; color: #64748b; }
+footer p + p { margin-top: 5px; }
 @media (max-width: 760px) {
     header { padding: 14px 5%; }
-    nav { flex-direction: column; gap: 12px; }
+    nav { flex-direction: column; }
     nav ul { justify-content: center; flex-wrap: wrap; gap: 2px; }
     nav a { padding: 8px 9px; font-size: 12px; }
     .hero { min-height: 520px; padding: 78px 6%; }
