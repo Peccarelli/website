@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Joe's Home Server Project">
+  <rect width="64" height="64" rx="14" fill="#0b1220"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#83b7f4" stroke-opacity=".35" stroke-width="3"/>
+  <!-- house silhouette -->
+  <path d="M32 9 8 30h8v22a2 2 0 0 0 2 2h28a2 2 0 0 0 2-2V30h8z" fill="#83b7f4"/>
+  <!-- server rack slots cut into the house -->
+  <rect x="22" y="31" width="20" height="7" rx="1.5" fill="#0b1220"/>
+  <rect x="22" y="41" width="20" height="7" rx="1.5" fill="#0b1220"/>
+  <circle cx="26" cy="34.5" r="1.7" fill="#83b7f4"/>
+  <circle cx="26" cy="44.5" r="1.7" fill="#83b7f4"/>
+</svg>
