@@ -81,3 +81,8 @@ a:focus-visible,button:focus-visible { outline:2px solid var(--site-blue); outli
   html { scroll-behavior:auto; }
   *,*::before,*::after { transition-duration:.01ms !important; }
 }
+
+/* Small donation link in the shared footer */
+footer .donate { font-size:11px; margin-top:8px !important; opacity:.85; }
+footer .donate a { color:inherit; text-decoration:underline; }
+footer .donate a:hover { color:#60a5fa; }
