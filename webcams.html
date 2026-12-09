@@ -40,6 +40,12 @@ h1 { font-size: clamp(32px, 5vw, 48px); color: white; margin: 15px 0; }
     height: 100%;
     border: 0;
 }
+.surf-report { background: #111827; border: 1px solid #293b54; border-radius: 12px; padding: 25px; max-width: 800px; margin: 0 auto 50px; }
+.surf-report h2 { color: white; font-size: 24px; margin-bottom: 4px; text-align: center; }
+.surf-report .when { color: #60a5fa; font-size: 13px; text-align: center; font-weight: bold; }
+.surf-report p.body { margin-top: 12px; color: #d1d5db; }
+.surf-report .meta { margin-top: 12px; font-size: 12px; color: #9ca3af; text-align: center; }
+.surf-report .meta a { color: #60a5fa; }
 .button { display: inline-block; padding: 12px 24px; background: #2563eb; color: white; text-decoration: none; border-radius: 5px; margin-top: 30px; }
 .button:hover { background: #3b82f6; }
 footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64748b; font-size: 12px; border-top: 1px solid #263449; }
@@ -70,6 +76,13 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 </section>
 
 <main class="container">
+<section class="surf-report" id="surf-report">
+<h2>Surf Report</h2>
+<div class="when" id="surf-report-title"></div>
+<p class="body" id="surf-report-body">Loading the latest report…</p>
+<p class="meta" id="surf-report-meta">Report from <a href="https://www.surf-station.com/" target="_blank" rel="noopener noreferrer">Surf Station</a></p>
+</section>
+
 <div class="cam-section">
 <h2 class="cam-title">St. Augustine</h2>
 <div class="video-wrapper">
@@ -99,5 +112,40 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <p>© 2026 Joe's Home Server Project</p>
 <p>Turning ideas into projects and possibilities into reality.</p>
 </footer>
+<script>
+(function () {
+  var body = document.getElementById("surf-report-body");
+  var title = document.getElementById("surf-report-title");
+  var meta = document.getElementById("surf-report-meta");
+  function fallback() {
+    body.textContent = "The latest report isn't available here right now. See today's report at Surf Station.";
+  }
+  function load() {
+    fetch("surf-report.json", { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("no report"); return r.json(); })
+      .then(function (d) {
+        if (!d || !d.summary) throw new Error("empty");
+        body.textContent = d.summary;
+        title.textContent = d.title || "";
+        var when = new Date(d.fetched_at);
+        var stale = isNaN(when) || (Date.now() - when.getTime()) > 12 * 3600 * 1000;
+        meta.textContent = "";
+        meta.appendChild(document.createTextNode("Report from "));
+        var a = document.createElement("a");
+        a.href = "https://www.surf-station.com/";
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = d.source_name || "Surf Station";
+        meta.appendChild(a);
+        if (!isNaN(when)) {
+          meta.appendChild(document.createTextNode(" · checked " + when.toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) + (stale ? " (may be out of date)" : "")));
+        }
+      })
+      .catch(fallback);
+  }
+  load();
+  setInterval(load, 30 * 60 * 1000);
+})();
+</script>
 </body>
 </html>

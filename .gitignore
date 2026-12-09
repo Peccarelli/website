@@ -1,3 +1,7 @@
 # Written by scripts/write-pi-status.py on the Raspberry Pi; changes every run,
 # so it must not be committed (it would conflict with `git pull`).
 pi-status.json
+
+# Written by scripts/fetch-surf-report.py on the Raspberry Pi; changes every run,
+# so it must not be committed (it would conflict with `git pull`).
+surf-report.json
