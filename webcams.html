@@ -43,7 +43,11 @@ h1 { font-size: clamp(32px, 5vw, 48px); color: white; margin: 15px 0; }
 .surf-report { background: #111827; border: 1px solid #293b54; border-radius: 12px; padding: 25px; max-width: 800px; margin: 0 auto 50px; }
 .surf-report h2 { color: white; font-size: 24px; margin-bottom: 4px; text-align: center; }
 .surf-report .when { color: #60a5fa; font-size: 13px; text-align: center; font-weight: bold; }
-.surf-report p.body { margin-top: 12px; color: #d1d5db; }
+.surf-report .body { margin-top: 12px; color: #d1d5db; }
+.surf-report dl.fields { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; text-align: left; }
+.surf-report dl.fields dt { color: #9ca3af; font-size: 14px; }
+.surf-report dl.fields dd { color: #e5e7eb; font-weight: bold; }
+@media (max-width: 600px) { .surf-report dl.fields { grid-template-columns: 1fr; gap: 0; } .surf-report dl.fields dd { margin-bottom: 8px; } }
 .surf-report .meta { margin-top: 12px; font-size: 12px; color: #9ca3af; text-align: center; }
 .surf-report .meta a { color: #60a5fa; }
 .button { display: inline-block; padding: 12px 24px; background: #2563eb; color: white; text-decoration: none; border-radius: 5px; margin-top: 30px; }
@@ -79,7 +83,7 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <section class="surf-report" id="surf-report">
 <h2>Surf Report</h2>
 <div class="when" id="surf-report-title"></div>
-<p class="body" id="surf-report-body">Loading the latest report…</p>
+<div class="body" id="surf-report-body">Loading the latest report…</div>
 <p class="meta" id="surf-report-meta">Report from <a href="https://www.surf-station.com/" target="_blank" rel="noopener noreferrer">Surf Station</a></p>
 </section>
 
@@ -125,7 +129,22 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
       .then(function (r) { if (!r.ok) throw new Error("no report"); return r.json(); })
       .then(function (d) {
         if (!d || !d.summary) throw new Error("empty");
-        body.textContent = d.summary;
+        body.textContent = "";
+        if (Array.isArray(d.fields) && d.fields.length) {
+          var dl = document.createElement("dl");
+          dl.className = "fields";
+          d.fields.forEach(function (f) {
+            var dt = document.createElement("dt");
+            dt.textContent = f[0];
+            var dd = document.createElement("dd");
+            dd.textContent = f[1];
+            dl.appendChild(dt);
+            dl.appendChild(dd);
+          });
+          body.appendChild(dl);
+        } else {
+          body.textContent = d.summary;
+        }
         title.textContent = d.title || "";
         var when = new Date(d.fetched_at);
         var stale = isNaN(when) || (Date.now() - when.getTime()) > 12 * 3600 * 1000;

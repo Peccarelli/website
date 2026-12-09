@@ -42,6 +42,21 @@ STOP_MARKERS = (
 )
 
 MAX_CHARS = 500
+
+# The report is a set of "Label: value" fields. Shown in this order.
+LABELS = (
+    "Report Title",
+    "Reporter",
+    "Report Of The Day",
+    "Change From Yesterday",
+    "Change From Last Report",
+    "Current Wave Size",
+    "Surface Conditions",
+    "Surf Station Surf Factor",
+)
+LABEL_RE = re.compile(r"(" + "|".join(re.escape(label) for label in LABELS) + r")\s*:", re.I)
+CANONICAL = {label.lower(): label for label in LABELS}
+HIDE_LABELS = {"Report Title"}
 TITLE_RE = re.compile(
     r"^(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?\b.*\d{1,2}/\d{1,2}",
     re.I,
@@ -105,8 +120,21 @@ def trim(text):
     return cut.rsplit(" ", 1)[0] + "…"
 
 
+def parse_fields(text):
+    """Split "Label: value Label: value" text into [(label, value), ...]."""
+    text = re.split(r"what'?s this\?", text, flags=re.I)[0].strip()
+    parts = LABEL_RE.split(text)
+    fields = []
+    for label, value in zip(parts[1::2], parts[2::2]):
+        label = CANONICAL.get(label.lower(), label)
+        value = value.strip(" \u00a0*")
+        if value and label not in HIDE_LABELS:
+            fields.append([label, value])
+    return fields
+
+
 def extract(lines):
-    """Return (title, summary) from the lines after the Report Overview heading."""
+    """Return (title, summary, fields) from the lines after the Report Overview heading."""
     start = None
     for i, line in enumerate(lines):
         if line.lower().strip(": ") == MARKER:
@@ -125,13 +153,18 @@ def extract(lines):
             title = line
             continue
         body.append(line)
-        if sum(len(part) for part in body) > MAX_CHARS * 2:
+        if sum(len(part) for part in body) > 3000:
             break
 
-    summary = trim(" ".join(body).strip())
+    text = " ".join(body).strip()
+    fields = parse_fields(text)
+    if fields:
+        summary = trim("; ".join(f"{label}: {value}" for label, value in fields))
+    else:
+        summary = trim(re.split(r"what'?s this\?", text, flags=re.I)[0].strip())
     if not summary:
         return None
-    return title, summary
+    return title, summary, fields
 
 
 def main():
@@ -158,10 +191,11 @@ def main():
             "Keeping the previous file."
         )
 
-    title, summary = found
+    title, summary, fields = found
     payload = {
         "title": title,
         "summary": summary,
+        "fields": fields,
         "source_name": "Surf Station",
         "source_url": SOURCE_URL,
         "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
