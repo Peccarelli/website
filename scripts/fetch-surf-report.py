@@ -57,6 +57,23 @@ LABELS = (
 LABEL_RE = re.compile(r"(" + "|".join(re.escape(label) for label in LABELS) + r")\s*:", re.I)
 CANONICAL = {label.lower(): label for label in LABELS}
 HIDE_LABELS = {"Report Title"}
+
+# Timestamped comments under the "Surf Report Comments" heading. Only the
+# latest few are kept, each trimmed, with the page linking to the full report.
+MAX_COMMENTS = 4
+COMMENT_CHARS = 350
+TIME_RE = re.compile(r"^\d{1,2}:\d{2}\s*[ap]\.?m\.?$", re.I)
+DAY_DATE_RE = re.compile(
+    r"^(monday|tuesday|wednesday|thursday|friday|saturday|sunday),\s+[a-z]+\s+\d{1,2}$", re.I
+)
+COMMENT_STOPS = (
+    "report overview",
+    "surf reporters",
+    "left up from yesterday",
+    "comments:",
+    "long range forecast",
+    "swell info",
+)
 TITLE_RE = re.compile(
     r"^(mon|tues?|wed(nes)?|thu(rs)?|fri|sat(ur)?|sun)(day)?\b.*\d{1,2}/\d{1,2}",
     re.I,
@@ -110,14 +127,60 @@ def fetch_html():
         return response.read().decode(charset, errors="replace")
 
 
-def trim(text):
-    if len(text) <= MAX_CHARS:
+def trim(text, limit=None):
+    limit = limit or MAX_CHARS
+    if len(text) <= limit:
         return text
-    cut = text[:MAX_CHARS]
+    cut = text[:limit]
     end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
-    if end > MAX_CHARS * 0.5:
+    if end > limit * 0.5:
         return cut[: end + 1]
     return cut.rsplit(" ", 1)[0] + "…"
+
+
+def parse_comment_block(block):
+    """Return (date, [{"time", "text"}]) for the lines after a comments heading."""
+    date = None
+    entries = []
+    current = None
+    for line in block:
+        low = line.lower()
+        if DAY_DATE_RE.match(line):
+            if date is None:
+                date = line
+                continue
+            break  # a second date means older comments
+        if any(low.startswith(stop) for stop in COMMENT_STOPS):
+            break
+        if TIME_RE.match(line):
+            if current:
+                entries.append(current)
+            current = {"time": line, "parts": []}
+        elif current is not None:
+            current["parts"].append(line)
+    if current:
+        entries.append(current)
+
+    comments = []
+    for entry in entries[:MAX_COMMENTS]:
+        text = " ".join(entry["parts"])
+        text = re.sub(r"^[\s:]+", "", text)
+        text = re.sub(r"\s+([,.;:!?…])", r"\1", text)
+        text = trim(text, COMMENT_CHARS)
+        if text:
+            comments.append({"time": entry["time"], "text": text})
+    return date, comments
+
+
+def parse_comments(lines):
+    """Find the first 'Surf Report Comments' block that has timestamped entries."""
+    for i, line in enumerate(lines):
+        if line.lower().strip(": ") != "surf report comments":
+            continue
+        date, comments = parse_comment_block(lines[i + 1 : i + 200])
+        if comments:
+            return date, comments
+    return None, []
 
 
 def parse_fields(text):
@@ -192,10 +255,13 @@ def main():
         )
 
     title, summary, fields = found
+    comments_date, comments = parse_comments(lines)
     payload = {
         "title": title,
         "summary": summary,
         "fields": fields,
+        "comments_date": comments_date,
+        "comments": comments,
         "source_name": "Surf Station",
         "source_url": SOURCE_URL,
         "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
