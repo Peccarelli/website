@@ -23,10 +23,26 @@ h1 { font-size: clamp(32px, 5vw, 48px); color: white; margin: 15px 0; }
 .container { max-width: 800px; margin: auto; padding: 60px 25px; }
 p { color: #cbd5e1; margin-bottom: 15px; }
 .supporters { margin: 40px 0; }
-.supporters h2 { font-size: 24px; margin-bottom: 16px; color: #60a5fa; }
-.supporters ul { list-style: none; padding: 0; }
-.supporters li { padding: 12px 0; border-bottom: 1px solid #293b54; font-size: 18px; }
-.supporters li:last-child { border-bottom: none; }
+.supporters h2 { font-size: 24px; margin-bottom: 20px; color: #60a5fa; text-align: center; }
+.supporter-list { display: flex; flex-direction: column; gap: 12px; }
+.supporter-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: #172338;
+  border: 1px solid #293b54;
+  border-radius: 10px;
+}
+.supporter-name { font-size: 18px; font-weight: 600; color: white; }
+.supporter-amount {
+  font-size: 16px;
+  color: #60a5fa;
+  font-weight: 500;
+  background: rgba(96, 165, 250, 0.1);
+  padding: 4px 12px;
+  border-radius: 20px;
+}
 .big-donate { text-align: center; margin: 40px 0; }
 .big-donate a { display: inline-block; padding: 16px 32px; background: #2563eb; color: white; text-decoration: none; border-radius: 8px; font-size: 18px; font-weight: bold; }
 .big-donate a:hover { background: #3b82f6; }
@@ -34,7 +50,7 @@ p { color: #cbd5e1; margin-bottom: 15px; }
 .button { display: inline-block; padding: 12px 24px; background: #2563eb; color: white; text-decoration: none; border-radius: 5px; margin: 8px; }
 .button:hover { background: #3b82f6; }
 footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64748b; font-size: 12px; border-top: 1px solid #263449; }
-@media (max-width: 600px) { header { padding: 15px 5%; } nav { justify-content: center; } .hero { padding: 55px 20px; } }
+@media (max-width: 600px) { header { padding: 15px 5%; } nav { justify-content: center; } .hero { padding: 55px 20px; } .supporter-item { flex-direction: column; gap: 8px; text-align: center; } }
 </style>
 <link rel="stylesheet" href="site-theme.css">
 </head>
@@ -63,9 +79,12 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <main class="container">
 <div class="supporters">
 <h2>Supporters</h2>
-<ul>
-<li>Christina - she donated $20</li>
-</ul>
+<div class="supporter-list">
+<div class="supporter-item">
+<span class="supporter-name">Christina</span>
+<span class="supporter-amount">$20</span>
+</div>
+</div>
 </div>
 <div class="big-donate">
 <a href="https://cash.app/$peccarelli" target="_blank" rel="noopener noreferrer">Support via Cash App</a>
