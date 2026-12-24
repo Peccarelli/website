@@ -20,36 +20,47 @@ nav a:hover { color: #60a5fa; }
 .eyebrow { color: #60a5fa; font-size: 12px; letter-spacing: 3px; font-weight: bold; }
 h1 { font-size: clamp(32px, 5vw, 48px); color: white; margin: 15px 0; }
 .hero p { max-width: 750px; margin: auto; color: #9ca3af; }
-.container { max-width: 1000px; margin: auto; padding: 60px 25px; }
-p { color: #cbd5e1; margin-bottom: 15px; }
-.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: start; }
-.service-card { display: flex; flex-direction: column; align-items: flex-start; padding: 32px 28px; background: #172338; border: 1px solid #293b54; border-radius: 12px; }
-.service-card .icon { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: 20px; font-size: 28px; background: rgba(91, 153, 226, .13); border: 1px solid rgba(131, 183, 244, .2); border-radius: 10px; }
-.service-card h2 { font-size: 24px; margin-bottom: 12px; }
-.service-card p:last-of-type { margin-bottom: 24px; }
-.service-card .button { margin-top: 16px; }
-.service-card video {
-  width: 100%;
-  max-width: 360px;
+.container { max-width: 1100px; margin: auto; padding: 50px 25px; }
+p { color: #cbd5e1; margin-bottom: 12px; }
+.service-list { display: flex; flex-direction: column; gap: 28px; }
+.service-tile {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 32px;
+  align-items: center;
+  padding: 32px;
+  background: #172338;
+  border: 1px solid #293b54;
+  border-radius: 12px;
+}
+.service-tile .text { }
+.service-tile .icon { display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 14px; font-size: 24px; background: rgba(91, 153, 226, .13); border: 1px solid rgba(131, 183, 244, .2); border-radius: 10px; }
+.service-tile h2 { font-size: 26px; margin-bottom: 10px; }
+.service-tile .button { margin-top: 12px; }
+.service-tile .media {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: center;
+}
+.service-tile video,
+.service-tile img.example,
+.service-tile .media-item img {
+  width: auto;
+  max-width: 180px;
+  max-height: 240px;
   height: auto;
   border-radius: 8px;
-  margin: 16px 0;
   border: 1px solid #293b54;
   background: #000;
+  object-fit: cover;
 }
-.service-card img.example {
-  width: 100%;
-  max-width: 360px;
-  height: auto;
-  border-radius: 8px;
-  margin: 16px 0;
-  border: 1px solid #293b54;
-}
-.service-card .example-title { font-size: 15px; font-weight: 600; color: #60a5fa; margin: 8px 0 4px; }
-.service-card .example-link { display: block; }
-.service-card .example-link img { cursor: pointer; transition: opacity 0.2s; }
-.service-card .example-link:hover img { opacity: 0.9; }
-.service-card .click-hint { font-size: 13px; color: #9ca3af; margin-top: -8px; margin-bottom: 16px; }
+.service-tile .media-item { text-align: center; }
+.service-tile .media-item .caption { font-size: 12px; color: #9ca3af; margin-top: 6px; }
+.service-tile .example-link { display: inline-block; }
+.service-tile .example-link img { cursor: pointer; transition: opacity 0.2s; }
+.service-tile .example-link:hover img { opacity: 0.9; }
 .product-section { margin-top: 40px; display: flex; flex-direction: column; gap: 24px; }
 .product-card { padding: 32px 28px; background: #172338; border: 1px solid #293b54; border-radius: 12px; text-align: center; }
 .product-card h3 { font-size: 22px; margin-bottom: 12px; color: #60a5fa; }
@@ -60,7 +71,13 @@ p { color: #cbd5e1; margin-bottom: 15px; }
 .button { display: inline-block; padding: 12px 24px; background: #2563eb; color: white; text-decoration: none; border-radius: 5px; margin: 8px; }
 .button:hover { background: #3b82f6; }
 footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64748b; font-size: 12px; border-top: 1px solid #263449; }
-@media (max-width: 600px) { header { padding: 15px 5%; } nav { justify-content: center; } .hero { padding: 55px 20px; } }
+@media (max-width: 800px) {
+  .service-tile { grid-template-columns: 1fr; }
+  .service-tile .media { justify-content: flex-start; }
+  header { padding: 15px 5%; }
+  nav { justify-content: center; }
+  .hero { padding: 55px 20px; }
+}
 </style>
 <link rel="stylesheet" href="site-theme.css">
 </head>
@@ -84,52 +101,70 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <p>From custom 3D prints to personalized engravings and smart home setups, I can help turn your idea into something you can hold in your hands or use every day.</p>
 </section>
 <main class="container">
-<div class="service-grid">
-<article class="service-card">
-<div class="icon" aria-hidden="true">🖨️</div>
-<h2>3D Printing</h2>
-<p>Have an idea for a gift, or just need a part that is hard to get? I can provide a quote for 3D printed PLA objects.</p>
-<p>Whether it's a one-of-a-kind keepsake, a replacement part, or a small project you've been dreaming up, send me your idea or design and we'll work out the details together.</p>
-<video autoplay muted loop playsinline controls>
-  <source src="videos/3d-print-toy-v2.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
-<p><strong>3D printed toys for kids.</strong> Can use existing files, or create something in particular.</p>
-<a class="button" href="mailto:service@jp-homeserver.com?subject=3D%20printing%20quote%20request">Request a quote</a>
-</article>
-<article class="service-card">
+<div class="service-list">
+
+<article class="service-tile">
+<div class="text">
 <div class="icon" aria-hidden="true">✨</div>
 <h2>Laser Engraving</h2>
 <p>Have something that you want to personalize in your own way? Reach out and we can get started on ideas.</p>
 <p>Whether it be a picture of your favorite animal, or simply your name engraved on an object, let's make something that's truly yours.</p>
+<a class="button" href="mailto:service@jp-homeserver.com?subject=Laser%20engraving%20request">Start a conversation</a>
+</div>
+<div class="media">
+<div class="media-item">
 <video autoplay muted loop playsinline controls>
   <source src="videos/laser-engrave-v2.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
-<p><strong>Creating and engraving custom wall displays or Christmas ornaments.</strong> This one in particular was for a 4x4 photo to be inserted and displayed for Christmas.</p>
-<p class="example-title">Another example of custom laser engraving for Christmas</p>
+<div class="caption">Custom wall displays & ornaments</div>
+</div>
+<div class="media-item">
 <a class="example-link" href="images/stitch-ornament-full.jpg" target="_blank" rel="noopener">
-  <img class="example" src="images/stitch-ornament-thumb.jpg" alt="Custom laser-engraved Stitch Christmas ornament personalized with the name Rainier and 2026, hanging on a tree. Click to view larger.">
+  <img class="example" src="images/stitch-ornament-thumb.jpg" alt="Custom laser-engraved Stitch Christmas ornament personalized with the name Rainier and 2026. Click to view larger.">
 </a>
-<p class="click-hint">Click the photo to view larger</p>
-<a class="button" href="mailto:service@jp-homeserver.com?subject=Laser%20engraving%20request">Start a conversation</a>
+<div class="caption">Christmas ornament — click to enlarge</div>
+</div>
+<div class="media-item">
+<img class="example" src="images/bills-shadow-box.jpg" alt="Buffalo Bills custom LED shadow box with laser-engraved team logo and personalization">
+<div class="caption">Sports team shadow box</div>
+</div>
+</div>
 </article>
-<article class="service-card">
+
+<article class="service-tile">
+<div class="text">
+<div class="icon" aria-hidden="true">🖨️</div>
+<h2>3D Printing</h2>
+<p>Have an idea for a gift, or just need a part that is hard to get? I can provide a quote for 3D printed PLA objects.</p>
+<p>Whether it's a one-of-a-kind keepsake, a replacement part, or a small project you've been dreaming up, send me your idea or design and we'll work out the details together.</p>
+<a class="button" href="mailto:service@jp-homeserver.com?subject=3D%20printing%20quote%20request">Request a quote</a>
+</div>
+<div class="media">
+<div class="media-item">
+<video autoplay muted loop playsinline controls>
+  <source src="videos/3d-print-toy-v2.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+<div class="caption">3D printed toys for kids</div>
+</div>
+</div>
+</article>
+
+<article class="service-tile">
+<div class="text">
 <div class="icon" aria-hidden="true">🏠</div>
 <h2>Home Automation & Camera Systems</h2>
 <p>Looking to modernize your home with smart automation or a reliable camera system? I can design and set up a solution tailored to your needs.</p>
 <p>Systems can be configured to run through a trusted cloud service for easy remote access, or hosted on a local home server for greater privacy and control. From lighting and sensors to security cameras and integrated routines, let's build something that works for your lifestyle.</p>
 <a class="button" href="mailto:service@jp-homeserver.com?subject=Home%20Automation%20or%20Camera%20System%20Quote">Request a quote</a>
+</div>
+<div class="media"></div>
 </article>
+
 </div>
+
 <div class="product-section">
-<div class="product-card">
-<h3>Featured Product: Sports Team Shadow Box</h3>
-<img src="images/bills-shadow-box.jpg" alt="Buffalo Bills Mafia custom LED shadow box with laser-engraved team logo and personalization">
-<p>Celebrate your favorite sports team with a custom shadow box like this Buffalo Bills example. Personalize it with laser engravings of team logos, player names, scores, or special messages, and add custom LED lights that illuminate the display for a glowing, one-of-a-kind keepsake.</p>
-<p>Perfect for fans, gifts, or memorials. Share your team and ideas for a quote.</p>
-<a class="button" href="mailto:service@jp-homeserver.com?subject=Sports%20Team%20Shadow%20Box%20Quote">Request a quote for Shadow Box</a>
-</div>
 <div class="product-card">
 <h3>Featured Product: Custom Earrings</h3>
 <p>Whether it be your favorite sports team, favorite food, or favorite hobby, we can create custom earrings just for you.</p>
@@ -137,6 +172,7 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <a class="button" href="mailto:service@jp-homeserver.com?subject=Custom%20Earrings%20Quote">Request a quote for Earrings</a>
 </div>
 </div>
+
 <div class="cta">
 <h2>Ready to get started?</h2>
 <p>Email <a href="mailto:service@jp-homeserver.com">service@jp-homeserver.com</a> with your idea and I'll get back to you with a quote.</p>
