@@ -4,8 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101827">
-<meta name="description" content="Explore Joe's projects and creations in technology, software development, home automation, music, and more.">
-<title>Joe's Projects & Creations</title>
+<meta name="description" content="Joe's Home Server Project: tech projects, home automation, 3D printing, laser engraving, and more.">
+<title>Joe's Home Server Project</title>
+<!-- Link preview -->
+<meta property="og:title" content="Joe's Home Server Project">
+<meta property="og:description" content="Projects, services (3D printing & laser engraving), beach webcams, and more from Joe's home server.">
+<meta property="og:image" content="https://jp-homeserver.com/images/bills-shadow-box.jpg">
+<meta property="og:url" content="https://jp-homeserver.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Joe's Home Server Project">
+<meta name="twitter:description" content="Projects, services, and live beach webcams.">
+<meta name="twitter:image" content="https://jp-homeserver.com/images/bills-shadow-box.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -29,26 +39,33 @@
 <main>
 <section class="hero" id="home">
     <div class="hero-content">
-        <div class="eyebrow">Welcome to my website</div>
         <h1>Joe's Home Server Project</h1>
-        <h2>Projects & Creations</h2>
-        <p>
-            Turning ideas into projects and possibilities into reality.
-            <br><br>
-            A place to explore my projects, share my ideas,
-            and showcase the things I'm passionate about.
-        </p>
-        <a href="#projects" class="button">Explore My Projects <span aria-hidden="true">→</span></a>
+        <p>Turning ideas into projects and possibilities into reality.</p>
+        <div class="hero-buttons">
+            <a href="#projects" class="button">My Projects <span aria-hidden="true">→</span></a>
+            <a href="#services" class="button">Services <span aria-hidden="true">→</span></a>
+        </div>
     </div>
 </section>
+
+<section class="whats-new">
+    <div class="section-inner">
+        <div class="section-kicker">What's new</div>
+        <ul class="news-list">
+            <li><time datetime="2026-12-10">Dec 10</time> Added Services page for 3D printing and laser engraving</li>
+            <li><time datetime="2026-12-09">Dec 9</time> Added beach webcams with live surf report</li>
+            <li><time datetime="2026-12-24">Dec 24</time> Refreshed homepage with shorter welcome and project tidy-up</li>
+        </ul>
+    </div>
+</section>
+
 <section class="projects" id="projects">
     <div class="section-inner">
         <div class="section-heading">
             <div class="section-kicker">What I'm working on</div>
             <h2 class="section-title">Projects & Creations</h2>
             <p class="section-description">
-                A collection of projects, ideas, and things
-                I've been working on.
+                A collection of projects, ideas, and things I've been working on.
             </p>
         </div>
         <div class="project-grid">
@@ -106,25 +123,27 @@
                 <span class="status">SMART HOME TECHNOLOGY</span>
                 <a href="home-automation.html" class="button">View Project <span aria-hidden="true">→</span></a>
             </div>
-            <div class="project-card">
-                <div class="icon" aria-hidden="true">🎥</div>
-                <h3>Beach Webcams</h3>
-                <p>
-                    Live views from St. Augustine and Jacksonville Beach, Florida.
-                </p>
-                <span class="status">LIVE CAMS</span>
-                <a href="webcams.html" class="button">View Webcams <span aria-hidden="true">→</span></a>
-            </div>
-            <div class="project-card">
-                <div class="icon" aria-hidden="true">💡</div>
-                <h3>Future Projects</h3>
-                <p>
-                    New ideas, experiments, applications,
-                    and creative concepts currently being
-                    explored or developed.
-                </p>
-                <span class="status">COMING SOON</span>
-                <a href="future-projects.html" class="button">View Project <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="future-line">
+            <a href="future-projects.html">Future Projects</a> — new ideas and experiments in progress.
+        </p>
+    </div>
+</section>
+
+<section class="services-home" id="services">
+    <div class="section-inner">
+        <div class="section-heading">
+            <div class="section-kicker">Made to order</div>
+            <h2 class="section-title">Services</h2>
+            <p class="section-description">
+                Custom 3D printing, laser engraving, and home automation or camera setups.
+            </p>
+        </div>
+        <div class="services-preview">
+            <img src="images/bills-shadow-box.jpg" alt="Custom laser-engraved Buffalo Bills shadow box with LED lighting">
+            <div>
+                <p>From personalized engravings like this sports team shadow box to 3D printed parts and smart home systems, I can turn your idea into something real.</p>
+                <a href="services.html" class="button">Get a quote <span aria-hidden="true">→</span></a>
             </div>
         </div>
     </div>
