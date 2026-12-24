@@ -20,7 +20,10 @@
   button, [role="button"] { cursor: pointer; }
   button, input, select { font: inherit; color: inherit; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
-  header { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+  .site-header { padding: calc(20px + env(safe-area-inset-top)) 8% 20px; }
+  .site-nav { display: flex; justify-content: space-between; align-items: center; }
+  .site-nav a { color: inherit; text-decoration: none; }
+  .dash-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
   .eyebrow { margin: 0; color: #60a5fa; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; }
   h1 { margin: 4px 0 0; font-size: 30px; letter-spacing: -0.03em; }
   h2 { margin: 0; font-size: 18px; }
@@ -46,7 +49,7 @@
   .ok { color: #34d399; }
   .warn { color: #fbbf24; }
   .bad { color: #f87171; }
-  .grid { display: grid; gap: 16px; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
   @media (min-width: 700px) { .grid.two { grid-template-columns: 1fr 1fr; } }
   .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
   .row, .link {
@@ -89,14 +92,28 @@
 <link rel="stylesheet" href="site-theme.css">
 </head>
 <body>
+<header class="site-header">
+<nav class="site-nav">
+<a class="logo" href="index.html">Joe's Home Server Project</a>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="index.html#projects">Projects</a></li>
+<li><a href="webcams.html">Webcams</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="support.html">Support</a></li>
+<li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
+</ul>
+</nav>
+</header>
 <main class="wrap">
-  <header>
+  <div class="dash-head">
     <div>
       <p class="eyebrow">Personal</p>
-      <h1>Joe's Home Server Project</h1>
+      <h1>Dashboard</h1>
     </div>
     <button class="btn" id="refresh" type="button">Refresh</button>
-  </header>
+  </div>
 
   <section class="card">
     <p class="tiny muted">Overall site status</p>
