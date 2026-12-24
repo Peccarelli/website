@@ -28,7 +28,27 @@ p { color: #cbd5e1; margin-bottom: 15px; }
 .service-card h2 { font-size: 24px; margin-bottom: 12px; }
 .service-card p:last-of-type { margin-bottom: 24px; }
 .service-card .button { margin: auto 0 0; }
-.service-card video, .service-card img.example { width: 100%; max-width: 480px; border-radius: 8px; margin: 16px 0; border: 1px solid #293b54; }
+.service-card video {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  border-radius: 8px;
+  margin: 16px 0;
+  border: 1px solid #293b54;
+  background: #000;
+}
+.service-card img.example {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 16px 0;
+  border: 1px solid #293b54;
+}
 .service-card .example-title { font-size: 15px; font-weight: 600; color: #60a5fa; margin: 8px 0 4px; }
 .service-card .example-link { display: block; }
 .service-card .example-link img { cursor: pointer; transition: opacity 0.2s; }
@@ -74,7 +94,7 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <h2>3D Printing</h2>
 <p>Have an idea for a gift, or just need a part that is hard to get? I can provide a quote for 3D printed PLA objects.</p>
 <p>Whether it's a one-of-a-kind keepsake, a replacement part, or a small project you've been dreaming up, send me your idea or design and we'll work out the details together.</p>
-<video autoplay muted loop playsinline controls poster="images/bills-shadow-box.jpg">
+<video autoplay muted loop playsinline controls style="aspect-ratio: 9/16;">
   <source src="videos/3d-print-toy.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
@@ -86,7 +106,7 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <h2>Laser Engraving</h2>
 <p>Have something that you want to personalize in your own way? Reach out and we can get started on ideas.</p>
 <p>Whether it be a picture of your favorite animal, or simply your name engraved on an object, let's make something that's truly yours.</p>
-<video autoplay muted loop playsinline controls>
+<video autoplay muted loop playsinline controls style="aspect-ratio: 9/16;">
   <source src="videos/laser-engrave.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
