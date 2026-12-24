@@ -86,3 +86,6 @@ a:focus-visible,button:focus-visible { outline:2px solid var(--site-blue); outli
 footer .donate { font-size:11px; margin-top:8px !important; opacity:.85; }
 footer .donate a { color:inherit; text-decoration:underline; }
 footer .donate a:hover { color:#60a5fa; }
+
+/* Site name in the header links home */
+nav.site-nav a.logo { padding:0; font-size:18px; font-weight:700; background:none; text-decoration:none; }

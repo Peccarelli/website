@@ -361,3 +361,18 @@ footer p + p { margin-top: 5px; }
         animation-iteration-count: 1 !important;
     }
 }
+
+/* About page */
+.hero.hero-compact { min-height: 0; padding-top: 70px; padding-bottom: 70px; }
+.hero-compact h1 { margin-top: 18px; }
+.music { text-align: center; border-top: 1px solid var(--line); }
+.recap {
+    display: flex; flex-direction: column; align-items: center; gap: 16px;
+    max-width: 360px; margin: auto; padding: 32px 24px;
+    background: var(--surface-raised); border: 1px solid var(--line); border-radius: 12px;
+    color: var(--text); text-decoration: none;
+}
+.recap:hover { border-color: var(--accent); }
+.recap img { width: 150px; height: 150px; }
+.recap strong { font-size: 22px; }
+.recap span { color: var(--muted); font-size: 14px; }
