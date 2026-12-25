@@ -163,6 +163,20 @@
   </div>
 
   <section class="card">
+    <h2>Pi services</h2>
+    <p class="tiny muted">Always-on services running on the Raspberry Pi. Admin panels are private and only reachable over Tailscale.</p>
+    <div class="row"><div><span class="name">Pi-hole</span><span class="tiny muted">Network-wide DNS and ad blocking</span></div><span class="tiny ok">Running</span></div>
+    <div class="row"><div><span class="name">Uptime Kuma</span><span class="tiny muted">Monitoring and email alerts for homelab + Pi</span></div><span class="tiny ok">Running</span></div>
+    <div class="row"><div><span class="name">Portainer</span><span class="tiny muted">Docker container management</span></div><span class="tiny ok">Running</span></div>
+    <div class="row"><div><span class="name">Homepage</span><span class="tiny muted">Private dashboard linking every service</span></div><span class="tiny ok">Running</span></div>
+    <div class="row"><div><span class="name">Watchtower</span><span class="tiny muted">Automatic daily container updates</span></div><span class="tiny ok">Running</span></div>
+    <div class="row"><div><span class="name">Nginx</span><span class="tiny muted">Local web server</span></div><span class="tiny ok">Running</span></div>
+    <div class="row"><div><span class="name">Cloudflared</span><span class="tiny muted">Secure Cloudflare Tunnel, no open ports</span></div><span class="tiny ok">Running</span></div>
+    <div class="row"><div><span class="name">Tailscale</span><span class="tiny muted">Private VPN linking Pi, homelab, and phone</span></div><span class="tiny ok">Running</span></div>
+    <p class="tiny muted" style="margin-top:12px;">Jellyfin and bulk storage run on the main homelab server. Full details on the <a href="raspberry-pi.html" style="color:#60a5fa;">Raspberry Pi page</a>.</p>
+  </section>
+
+  <section class="card">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
       <h2>Quick links</h2>
       <button class="btn ghost" id="reset" type="button">Reset</button>
