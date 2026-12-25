@@ -79,6 +79,21 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 </section>
 
 <section>
+<h2>Services Running on the Pi</h2>
+<p>The Pi is the always-on utility box for the homelab. It runs lightweight Docker containers on a 2GB RAM board with a 64GB SD card, while heavier jobs like Jellyfin live on the main homelab server. These are the services currently running:</p>
+<div class="info-grid">
+<div class="info-card"><h3>🕳️ Pi-hole</h3><p>Network-wide DNS and ad blocking. Every device on the home network uses the Pi to resolve addresses, so ads, trackers, and known malicious domains are blocked before they ever load, on phones, TVs, and computers alike, with no per-device software.</p></div>
+<div class="info-card"><h3>📊 Uptime Kuma</h3><p>Monitoring and alerting. It pings the homelab server and the Pi itself every 60 seconds and sends an email alert the moment something goes down or comes back up, so a frozen server is noticed in a minute instead of hours later.</p></div>
+<div class="info-card"><h3>🐳 Portainer</h3><p>Container management. A web dashboard for starting, stopping, restarting, and inspecting every Docker container on the Pi, which makes day-to-day maintenance possible from a browser instead of SSH.</p></div>
+<div class="info-card"><h3>🏠 Homepage</h3><p>One dashboard linking every service. Instead of remembering which port each tool runs on, Homepage puts Portainer, Uptime Kuma, Pi-hole, and the web server on a single page with live CPU, memory, and disk stats for the Pi.</p></div>
+<div class="info-card"><h3>🔄 Watchtower</h3><p>Automatic container updates. Once a day it checks for newer images of the running containers, updates them, and cleans up the old images, keeping services patched without manual work.</p></div>
+<div class="info-card"><h3>🌐 Nginx</h3><p>Web server. Serves web content from the Pi and acts as a lightweight front door for local pages and services on the home network.</p></div>
+<div class="info-card"><h3>☁️ Cloudflared</h3><p>Cloudflare Tunnel connector. It creates a secure outbound tunnel so selected services can be reached through Cloudflare without opening inbound ports on the home router.</p></div>
+<div class="info-card"><h3>🔐 Tailscale</h3><p>Private mesh VPN. The Pi, homelab server, and phone are linked on a private Tailscale network, so every service above can be reached securely from anywhere as if I were at home, with nothing exposed to the public internet.</p></div>
+</div>
+</section>
+
+<section>
 <h2>How It Works</h2>
 <ul>
 <li>Select a use case or idea worth exploring.</li>
@@ -100,7 +115,7 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <div class="info-grid">
 <div class="info-card"><h3>Category</h3><p>Hardware & Technology</p></div>
 <div class="info-card"><h3>Platform</h3><p>Raspberry Pi</p></div>
-<div class="info-card"><h3>Project Status</h3><p>Ongoing Exploration</p></div>
+<div class="info-card"><h3>Project Status</h3><p>Running in Production</p></div>
 </div>
 </section>
 
