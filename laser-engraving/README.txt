@@ -131,3 +131,12 @@ generated line art. No logos/text. No hole/tag.
 - Each: approx 32 x 22.7 mm, mirrored pair
 - Red = cut outline, blue = engrave detail
 - Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+13. jaguar-head-earrings.svg  (+ jaguar-head-earrings-preview.svg)
+------------------------------------------------------------
+Original roaring jaguar head stud earrings, spotted fur. Traced
+from generated line art. No logos/text. No hole/tag.
+- Each: approx 30 x 23.9 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).

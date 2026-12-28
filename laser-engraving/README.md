@@ -38,3 +38,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Gator Head
 ![Gator head earrings](gator-head-earrings-preview.svg)
+
+## Jaguar Head
+![Jaguar head earrings](jaguar-head-earrings-preview.svg)
