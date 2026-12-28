@@ -73,3 +73,36 @@ generated line art. Car-shaped cutout, no hole/tag, no logos.
 - Each car: approx 34 x 17.7 mm
 - Red = cut outline, blue = engrave detail
 - Finishing: glue flat-pad stud post to back center (E6000/epoxy).
+
+PREVIEWS
+Each design has a matching *-preview.jpg screenshot in this folder
+so you can see what it looks like without opening the SVG.
+Red in previews = cut outline, blue = engrave.
+
+------------------------------------------------------------
+5. supra-34-earrings.svg  (+ supra-34-earrings-preview.jpg)
+------------------------------------------------------------
+Toyota Supra MK4-style coupe stud earrings, three-quarter front view.
+Traced from generated line art. No hole/tag, no logos.
+- Each car: approx 34 x 17.7 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+6. rx7-34-earrings.svg  (+ rx7-34-earrings-preview.jpg)
+------------------------------------------------------------
+Mazda RX-7 FD-style coupe stud earrings, three-quarter front view.
+Traced from generated line art. No hole/tag, no logos.
+- Each car: approx 34 x 17.7 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+7. wrx-34-earrings.svg  (+ wrx-34-earrings-preview.jpg)
+------------------------------------------------------------
+Subaru WRX STI-style rally sedan stud earrings, three-quarter front
+view, hood scoop and rear wing. Traced from generated line art.
+No hole/tag, no logos.
+- Each car: approx 34 x 19.1 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).
