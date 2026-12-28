@@ -21,18 +21,17 @@ GENERAL NOTES
 
 ------------------------------------------------------------
 1. honda-hatch-earrings.svg
-------------------------------------------------------------
-Honda-inspired (Civic-style) hatchback stud earrings.
-Detailed line art, car-shaped cutout, no background tag, no hole.
-- Canvas: 80 x 24 mm, mirrored pair
-- Each car: approx 31.5 x 11.5 mm
-- Red = cut silhouette, blue = engraved detail lines
-  (glasshouse, door lines, handles, lights, mirror, wheels)
+Honda-inspired (Civic-style) hatchback stud earrings, side profile.
+Traced from generated line art. Car-shaped cutout with smooth outline,
+no background tag, no hole, no logos.
+- Canvas: 74 x 17 mm, mirrored pair
+- Each car: approx 34 x 14.5 mm
+- Red = cut outline, blue = engrave detail (glass, doors, handles,
+  mirror, lights, detailed alloy wheels)
+- Wheel spokes are fine detail at this size: engrave at low power.
 - Finishing: glue flat-pad stud post to the back, centered around
   the door area and slightly above center for balance.
   Use E6000 or epoxy, not superglue.
-- Fragile spots: spoiler tip and mirror. Handle gently when
-  removing from the sheet.
 
 ------------------------------------------------------------
 2. race-car-earrings.svg
