@@ -1,0 +1,55 @@
+LASER ENGRAVING FILES
+Joseph Peccarelli / JP-Homeserver
+Machine: Creality Falcon A1 Pro 20W Dual Laser Kit
+Created: 2026-12-27
+
+COLOR CONVENTION (all files)
+- Red   = cut
+- Blue  = engrave / score
+- White = knockout shapes, set to ignore / no-output in laser software
+
+GENERAL NOTES
+- All SVGs are sized in millimeters. On import, verify the canvas size
+  matches the dimensions listed below; rescale if it imports in inches
+  or pixels.
+- Engrave before cutting so pieces cannot shift in the sheet.
+- Test on a spare piece of the same material first, using the Falcon
+  A1 Pro material preset as a starting point. Pick the lowest power
+  that gives a clean result without charred edges.
+- Convert any added text to outlines/paths before sending the job.
+- Original artwork only; no brand logos, so pieces are safe to sell.
+
+------------------------------------------------------------
+1. honda-hatch-earrings.svg
+------------------------------------------------------------
+Honda-inspired (Civic-style) hatchback stud earrings.
+Detailed line art, car-shaped cutout, no background tag, no hole.
+- Canvas: 80 x 24 mm, mirrored pair
+- Each car: approx 31.5 x 11.5 mm
+- Red = cut silhouette, blue = engraved detail lines
+  (glasshouse, door lines, handles, lights, mirror, wheels)
+- Finishing: glue flat-pad stud post to the back, centered around
+  the door area and slightly above center for balance.
+  Use E6000 or epoxy, not superglue.
+- Fragile spots: spoiler tip and mirror. Handle gently when
+  removing from the sheet.
+
+------------------------------------------------------------
+2. race-car-earrings.svg
+------------------------------------------------------------
+Cartoon race car earrings with exaggerated wheels (rear larger),
+spoiler, smoke puffs and speed lines, blank door number roundel
+for personalization.
+- Canvas: 92 x 40 mm, mirrored pair
+- Each tag: 40 x 30 mm rounded rectangle, 2.2 mm hanging hole
+- Red = cut (tag + hole), blue = engrave/fill,
+  white = knockouts (window, roundel, wheel centers, stripe)
+- Finishing: light sand, seal, jump ring + fish-hook or stud finding.
+- Optional: engrave a number/initial in the blank door roundel.
+
+------------------------------------------------------------
+MATERIALS / HARDWARE
+- Basswood sheet stock (earrings)
+- Flat-pad stud posts + butterfly backs, or fish-hook findings
+- Jump rings 6/8 mm for tag-style pieces
+- E6000 / epoxy for stud backs
