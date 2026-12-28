@@ -47,3 +47,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Pizza Slice
 ![Pizza slice earrings](pizza-slice-earrings-preview.svg)
+
+## Taco
+![Taco earrings](taco-earrings-preview.svg)

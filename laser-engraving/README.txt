@@ -158,3 +158,12 @@ Traced from generated line art. No hole/tag.
 - Each: approx 28 x 31.3 mm, mirrored pair
 - Red = cut outline, blue = engrave detail
 - Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+16. taco-earrings.svg  (+ taco-earrings-preview.svg)
+------------------------------------------------------------
+Hard-shell taco stud earrings, angled view. Traced from generated
+line art. No hole/tag.
+- Each: approx 30 x 24.1 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).
