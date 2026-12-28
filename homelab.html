@@ -74,6 +74,12 @@ footer { background: #080d18; text-align: center; padding: 30px 20px; color: #64
 <div class="info-card"><h3>💾 NAS Storage</h3><p>Bulk storage for the whole setup. Two Seagate IronWolf 8TB NAS drives are on the way, with a plan to link 8TB of storage to everything: media library, backups, and project files in one place.</p></div>
 <div class="info-card"><h3>📊 Monitored by Uptime Kuma</h3><p>The Raspberry Pi pings the homelab every 60 seconds and sends an email alert if it goes down or comes back. After the server froze unnoticed for hours, monitoring was the first fix.</p></div>
 <div class="info-card"><h3>🔐 Tailscale</h3><p>Private mesh VPN. The homelab, Pi, and phone share a private Tailscale network, so Jellyfin and file access work securely from anywhere without exposing ports to the public internet.</p></div>
+<div class="info-card"><h3>🙋 Seerr</h3><p>Media request page. Family and friends browse movies and shows, tap request, and approved picks flow automatically into the library pipeline. Signs in with Jellyfin accounts, so there are no extra passwords to manage.</p></div>
+<div class="info-card"><h3>🎥 Radarr</h3><p>Movie automation. Watches for requested movies, finds the best available release at the chosen quality, and files finished downloads into the Jellyfin movies library, organized and renamed.</p></div>
+<div class="info-card"><h3>📺 Sonarr</h3><p>TV automation. Tracks requested shows season by season, grabs new episodes as they appear, and keeps the shows library sorted so Jellyfin always shows what is ready to watch.</p></div>
+<div class="info-card"><h3>🔎 Prowlarr</h3><p>Indexer manager. One place to manage every search source for Radarr and Sonarr, keeping them in sync automatically. FlareSolverr runs alongside it to handle sources protected by Cloudflare checks.</p></div>
+<div class="info-card"><h3>⬇️ qBittorrent + Gluetun</h3><p>Download client running inside a VPN tunnel. All download traffic stays encrypted and separate from the rest of the network, while Jellyfin streaming stays direct and fast.</p></div>
+<div class="info-card"><h3>🌙 Moonfin</h3><p>Netflix-style front end for Jellyfin. A polished browsing experience with discovery rows and built-in Seerr requesting, so picking something to watch and asking for something new happen in the same app.</p></div>
 </div>
 </section>
 
