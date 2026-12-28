@@ -176,3 +176,16 @@ generated line art. Blank label can take a year/initials.
 - Each: approx 30 x 38.4 mm, mirrored pair
 - Red = cut outline, blue = engrave detail
 - Stud post glued near top of back (E6000/epoxy).
+
+------------------------------------------------------------
+18. newyear-2027-earrings.svg  (+ newyear-2027-earrings-preview.svg)
+------------------------------------------------------------
+Plain 2027 numbers, no decorations. Party free-sample design.
+Duplicated pair (not mirrored, numbers must read correctly).
+- Each: approx 34 x 13.3 mm
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).
+
+PRICING (agreed 2026-12-27)
+Plain engraved wood $15/pair, hand-painted $20/pair,
+custom/personalized +$5, two hand-painted pairs $35.

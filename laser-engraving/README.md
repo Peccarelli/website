@@ -53,3 +53,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Champagne
 ![Champagne earrings](champagne-earrings-preview.svg)
+
+## 2027
+![2027 earrings](newyear-2027-earrings-preview.svg)
