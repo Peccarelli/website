@@ -140,3 +140,12 @@ from generated line art. No logos/text. No hole/tag.
 - Each: approx 30 x 23.9 mm, mirrored pair
 - Red = cut outline, blue = engrave detail
 - Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+14. tacoma-34-earrings.svg  (+ tacoma-34-earrings-preview.svg)
+------------------------------------------------------------
+Toyota Tacoma-style crew cab pickup stud earrings, three-quarter
+front view. Traced from generated line art. No logos/text.
+- Each: approx 34 x 18.5 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).

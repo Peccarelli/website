@@ -41,3 +41,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Jaguar Head
 ![Jaguar head earrings](jaguar-head-earrings-preview.svg)
+
+## Tacoma
+![Tacoma earrings](tacoma-34-earrings-preview.svg)
