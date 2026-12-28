@@ -23,5 +23,3 @@ Full sizes and notes are in [README.txt](README.txt).
 ## Chihuahua Face
 ![Chihuahua earrings](chihuahua-earrings-preview.svg)
 
-## Race Car
-![Race car earrings](race-car-earrings-preview.svg)

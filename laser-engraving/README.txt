@@ -34,26 +34,6 @@ no background tag, no hole, no logos.
   Use E6000 or epoxy, not superglue.
 
 ------------------------------------------------------------
-2. race-car-earrings.svg
-------------------------------------------------------------
-Cartoon race car earrings with exaggerated wheels (rear larger),
-spoiler, smoke puffs and speed lines, blank door number roundel
-for personalization.
-- Canvas: 92 x 40 mm, mirrored pair
-- Each tag: 40 x 30 mm rounded rectangle, 2.2 mm hanging hole
-- Red = cut (tag + hole), blue = engrave/fill,
-  white = knockouts (window, roundel, wheel centers, stripe)
-- Finishing: light sand, seal, jump ring + fish-hook or stud finding.
-- Optional: engrave a number/initial in the blank door roundel.
-
-------------------------------------------------------------
-MATERIALS / HARDWARE
-- Basswood sheet stock (earrings)
-- Flat-pad stud posts + butterfly backs, or fish-hook findings
-- Jump rings 6/8 mm for tag-style pieces
-- E6000 / epoxy for stud backs
-
-------------------------------------------------------------
 3. chihuahua-earrings.svg
 Cute chihuahua FACE stud earrings, three-quarter view, head-shaped
 cutout, no hole/tag. Traced from generated line art.
