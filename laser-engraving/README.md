@@ -1,0 +1,27 @@
+# Laser Engraving Designs
+
+Stud earring designs for the Creality Falcon A1 Pro.
+Red = cut outline, blue = engrave. No holes, no background tags,
+glue a flat-pad stud post to the back center (E6000/epoxy).
+Full sizes and notes are in [README.txt](README.txt).
+
+## Honda Hatch
+![Honda hatch earrings](honda-hatch-earrings-preview.svg)
+
+## Nissan Skyline (three-quarter)
+![Skyline earrings](skyline-34-earrings-preview.svg)
+
+## Toyota Supra (three-quarter)
+![Supra earrings](supra-34-earrings-preview.svg)
+
+## Mazda RX-7 (three-quarter)
+![RX-7 earrings](rx7-34-earrings-preview.svg)
+
+## Subaru WRX (three-quarter)
+![WRX earrings](wrx-34-earrings-preview.svg)
+
+## Chihuahua Face
+![Chihuahua earrings](chihuahua-earrings-preview.svg)
+
+## Race Car
+![Race car earrings](race-car-earrings-preview.svg)
