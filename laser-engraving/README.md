@@ -44,3 +44,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Tacoma
 ![Tacoma earrings](tacoma-34-earrings-preview.svg)
+
+## Pizza Slice
+![Pizza slice earrings](pizza-slice-earrings-preview.svg)

@@ -149,3 +149,12 @@ front view. Traced from generated line art. No logos/text.
 - Each: approx 34 x 18.5 mm, mirrored pair
 - Red = cut outline, blue = engrave detail
 - Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+15. pizza-slice-earrings.svg  (+ pizza-slice-earrings-preview.svg)
+------------------------------------------------------------
+Pepperoni pizza slice stud earrings, angled view, no cheese pull.
+Traced from generated line art. No hole/tag.
+- Each: approx 28 x 31.3 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).
