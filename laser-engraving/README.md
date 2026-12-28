@@ -26,3 +26,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Shark
 ![Shark earrings](shark-earrings-preview.svg)
+
+## Palm Tree
+![Palm tree earrings](palm-tree-earrings-preview.svg)

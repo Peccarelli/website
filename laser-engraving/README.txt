@@ -95,3 +95,12 @@ line art. No hole/tag.
 - Each shark: approx 34 x 17.8 mm, mirrored pair
 - Red = cut outline, blue = engrave detail
 - Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+9. palm-tree-earrings.svg  (+ palm-tree-earrings-preview.svg)
+------------------------------------------------------------
+Palm tree with ocean waves at base stud earrings. Traced from
+generated line art. No hole/tag.
+- Each: approx 24 x 28.8 mm, mirrored pair
+- Red = cut outline, blue = engrave detail (fine fronds: engrave light)
+- Stud post glued to back center (E6000/epoxy).
