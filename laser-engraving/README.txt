@@ -113,3 +113,12 @@ No hole/tag. Long dangle style; stud near top so it hangs.
 - Each: approx 16 x 46.6 mm, mirrored pair (scale down if needed)
 - Red = cut outline, blue = engrave detail
 - Stud post glued near top of back (E6000/epoxy).
+
+------------------------------------------------------------
+11. lighthouse-earrings.svg  (+ lighthouse-earrings-preview.svg)
+------------------------------------------------------------
+Striped lighthouse three-quarter view, waves on rocks, no light
+beams. Traced from generated line art. No hole/tag.
+- Each: approx 24 x 27.4 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).

@@ -32,3 +32,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Surfboard
 ![Surfboard earrings](surfboard-earrings-preview.svg)
+
+## Lighthouse
+![Lighthouse earrings](lighthouse-earrings-preview.svg)
