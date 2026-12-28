@@ -167,3 +167,12 @@ line art. No hole/tag.
 - Each: approx 30 x 24.1 mm, mirrored pair
 - Red = cut outline, blue = engrave detail
 - Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+17. champagne-earrings.svg  (+ champagne-earrings-preview.svg)
+------------------------------------------------------------
+Champagne bottle with a flute glass on each side. Traced from
+generated line art. Blank label can take a year/initials.
+- Each: approx 30 x 38.4 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued near top of back (E6000/epoxy).

@@ -50,3 +50,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Taco
 ![Taco earrings](taco-earrings-preview.svg)
+
+## Champagne
+![Champagne earrings](champagne-earrings-preview.svg)
