@@ -86,3 +86,12 @@ No hole/tag, no logos.
 - Each car: approx 34 x 19.1 mm, mirrored pair
 - Red = cut outline, blue = engrave detail
 - Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+8. shark-earrings.svg  (+ shark-earrings-preview.svg)
+------------------------------------------------------------
+Great white shark stud earrings, side view. Traced from generated
+line art. No hole/tag.
+- Each shark: approx 34 x 17.8 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).

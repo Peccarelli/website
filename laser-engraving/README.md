@@ -23,3 +23,6 @@ Full sizes and notes are in [README.txt](README.txt).
 ## Chihuahua Face
 ![Chihuahua earrings](chihuahua-earrings-preview.svg)
 
+
+## Shark
+![Shark earrings](shark-earrings-preview.svg)
