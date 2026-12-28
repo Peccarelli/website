@@ -55,11 +55,11 @@ MATERIALS / HARDWARE
 - E6000 / epoxy for stud backs
 
 ------------------------------------------------------------
-3. chihuahua-earrings.svg  [WORK IN PROGRESS - still being refined]
-Cute chihuahua FACE stud earrings, head-shaped cutout, no hole/tag.
-Wide angled ears, big eyes, muzzle with tiny tongue, cheek lines.
-(An earlier full-body side-profile version was replaced by this face.)
-- Canvas: 62 x 32 mm, pair
-- Each face: approx 23 x 20 mm
-- Red = cut silhouette, blue = engrave detail
+3. chihuahua-earrings.svg
+Cute chihuahua FACE stud earrings, three-quarter view, head-shaped
+cutout, no hole/tag. Traced from generated line art.
+Big upright ears, big eyes, small muzzle.
+- Canvas: 54 x 30 mm, mirrored pair
+- Each face: approx 24 x 27 mm
+- Red = cut outline, blue = engrave detail
 - Finishing: glue flat-pad stud post to back center (E6000/epoxy).
