@@ -122,3 +122,12 @@ beams. Traced from generated line art. No hole/tag.
 - Each: approx 24 x 27.4 mm, mirrored pair
 - Red = cut outline, blue = engrave detail
 - Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+12. gator-head-earrings.svg  (+ gator-head-earrings-preview.svg)
+------------------------------------------------------------
+Original alligator head stud earrings, jaws open. Traced from
+generated line art. No logos/text. No hole/tag.
+- Each: approx 32 x 22.7 mm, mirrored pair
+- Red = cut outline, blue = engrave detail
+- Stud post glued to back center (E6000/epoxy).

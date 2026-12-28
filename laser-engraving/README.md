@@ -35,3 +35,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Lighthouse
 ![Lighthouse earrings](lighthouse-earrings-preview.svg)
+
+## Gator Head
+![Gator head earrings](gator-head-earrings-preview.svg)
