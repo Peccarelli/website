@@ -104,3 +104,12 @@ generated line art. No hole/tag.
 - Each: approx 24 x 28.8 mm, mirrored pair
 - Red = cut outline, blue = engrave detail (fine fronds: engrave light)
 - Stud post glued to back center (E6000/epoxy).
+
+------------------------------------------------------------
+10. surfboard-earrings.svg  (+ surfboard-earrings-preview.svg)
+------------------------------------------------------------
+Surfboard with wave-and-sun design. Traced from generated line art.
+No hole/tag. Long dangle style; stud near top so it hangs.
+- Each: approx 16 x 46.6 mm, mirrored pair (scale down if needed)
+- Red = cut outline, blue = engrave detail
+- Stud post glued near top of back (E6000/epoxy).

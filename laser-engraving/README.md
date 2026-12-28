@@ -29,3 +29,6 @@ Full sizes and notes are in [README.txt](README.txt).
 
 ## Palm Tree
 ![Palm tree earrings](palm-tree-earrings-preview.svg)
+
+## Surfboard
+![Surfboard earrings](surfboard-earrings-preview.svg)
