@@ -53,3 +53,13 @@ MATERIALS / HARDWARE
 - Flat-pad stud posts + butterfly backs, or fish-hook findings
 - Jump rings 6/8 mm for tag-style pieces
 - E6000 / epoxy for stud backs
+
+------------------------------------------------------------
+3. chihuahua-earrings.svg  [WORK IN PROGRESS - still being refined]
+Cute chihuahua FACE stud earrings, head-shaped cutout, no hole/tag.
+Wide angled ears, big eyes, muzzle with tiny tongue, cheek lines.
+(An earlier full-body side-profile version was replaced by this face.)
+- Canvas: 62 x 32 mm, pair
+- Each face: approx 23 x 20 mm
+- Red = cut silhouette, blue = engrave detail
+- Finishing: glue flat-pad stud post to back center (E6000/epoxy).
