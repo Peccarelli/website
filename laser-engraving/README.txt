@@ -62,3 +62,14 @@ Big upright ears, big eyes, small muzzle.
 - Each face: approx 24 x 27 mm
 - Red = cut outline, blue = engrave detail
 - Finishing: glue flat-pad stud post to back center (E6000/epoxy).
+
+------------------------------------------------------------
+4. skyline-34-earrings.svg
+------------------------------------------------------------
+Nissan Skyline R34-style coupe stud earrings, three-quarter front
+view (grille, headlights, hood, side body, rear wing). Traced from
+generated line art. Car-shaped cutout, no hole/tag, no logos.
+- Canvas: 74 x 20 mm, mirrored pair
+- Each car: approx 34 x 17.7 mm
+- Red = cut outline, blue = engrave detail
+- Finishing: glue flat-pad stud post to back center (E6000/epoxy).
