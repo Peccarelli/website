@@ -75,12 +75,12 @@ generated line art. Car-shaped cutout, no hole/tag, no logos.
 - Finishing: glue flat-pad stud post to back center (E6000/epoxy).
 
 PREVIEWS
-Each design has a matching *-preview.jpg screenshot in this folder
+Each design has a matching *-preview.svg screenshot in this folder
 so you can see what it looks like without opening the SVG.
 Red in previews = cut outline, blue = engrave.
 
 ------------------------------------------------------------
-5. supra-34-earrings.svg  (+ supra-34-earrings-preview.jpg)
+5. supra-34-earrings.svg  (+ supra-34-earrings-preview.svg)
 ------------------------------------------------------------
 Toyota Supra MK4-style coupe stud earrings, three-quarter front view.
 Traced from generated line art. No hole/tag, no logos.
@@ -89,7 +89,7 @@ Traced from generated line art. No hole/tag, no logos.
 - Stud post glued to back center (E6000/epoxy).
 
 ------------------------------------------------------------
-6. rx7-34-earrings.svg  (+ rx7-34-earrings-preview.jpg)
+6. rx7-34-earrings.svg  (+ rx7-34-earrings-preview.svg)
 ------------------------------------------------------------
 Mazda RX-7 FD-style coupe stud earrings, three-quarter front view.
 Traced from generated line art. No hole/tag, no logos.
@@ -98,7 +98,7 @@ Traced from generated line art. No hole/tag, no logos.
 - Stud post glued to back center (E6000/epoxy).
 
 ------------------------------------------------------------
-7. wrx-34-earrings.svg  (+ wrx-34-earrings-preview.jpg)
+7. wrx-34-earrings.svg  (+ wrx-34-earrings-preview.svg)
 ------------------------------------------------------------
 Subaru WRX STI-style rally sedan stud earrings, three-quarter front
 view, hood scoop and rear wing. Traced from generated line art.
