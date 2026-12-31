@@ -1,0 +1,62 @@
+Ryan Flaitz - Service Technician Shadowbox Plaque
+Workflow / Build Notes
+================================================
+
+DESIGN
+- First mockup version (no Honda wording) so Ryan can take it anywhere if he moves on from Honda.
+- Multi-layered shadowbox, raised name + raised title, LED lights around inside frame.
+- Finished size in SVG: 300mm x 200mm (about 11.8" x 7.9"). Scale all layers together if you want a different size.
+
+FILES
+- ryan-flaitz-plaque-layers.svg - layered cut file, sized in millimeters
+- ryan-flaitz-plaque-preview.webp - mockup preview
+- workflow.txt - this file
+
+COLOR CONVENTION IN SVG
+- RED = cut
+- BLUE = engrave / score
+- GREEN dashed = guide only. Set to Ignore or delete before cutting.
+- IMPORTANT: Convert all text to outlines/paths in your laser software before sending, so the font cannot substitute.
+
+LAYERS (back to front)
+1. Layer 1 - Back panel: 290x190mm rounded rectangle. Paint/stain dark charcoal/black.
+2. Layer 2 - Outer frame: outer rectangle with 260x160mm window. Natural maple/birch, clear coat.
+3. Layer 3 - LED channel spacer: frame ring between back panel and outer frame. Stack 2-3 of these (depending on material thickness) to create shadowbox depth and room to route LED strip. Leave a small notch/gap at bottom center for LED wire exit before gluing.
+4. Layer 4 - Decor layer: gear (top right), car silhouette (bottom left), wrench, diagonal score lines. Natural wood with red/silver paint accents if desired. Glue flat to back panel.
+5. Layer 5 - Name, raised: "Ryan Flaitz" letters. Cut 2 copies and stack/glue for extra depth, or mount on small standoffs/foam dots. Natural wood face, dark edge.
+6. Layer 6 - Title bar: 230x28mm bar. Silver/gray paint or metallic acrylic.
+7. Layer 7 - Title letters, raised: "SERVICE TECHNICIAN". Black paint/acrylic. Glue centered on title bar, then glue bar over decor layer below name.
+
+MATERIALS (suggested)
+- 3mm or 1/8" birch plywood for back, frame, spacer, decor, name
+- 3mm black acrylic or painted plywood for title letters
+- Silver paint or metallic acrylic for title bar
+- USB LED strip, warm white, with remote/dimmer if possible
+- Wood glue, CA glue for letters, painter's tape for alignment
+- Sandpaper 220, clear coat / poly
+- Sawtooth hanger or keyhole slot on back, plus small easel feet if desk display
+
+WORKFLOW
+1. Measure your actual material thickness first. Spacer stack height = LED strip height + clearance. Aim for 12-18mm total shadowbox depth.
+2. Import SVG, confirm 300x200mm on import. Delete/ignore green guides. Convert text to paths.
+3. Test cut one letter and one frame corner on scrap. Check kerf and fit, especially frame window vs spacer.
+4. Cut order: engrave/score first, then cut, so pieces cannot shift.
+5. Sand lightly, remove masking, paint layers before assembly: back dark, decor accents red/silver, title bar silver, title letters black, name/frame natural with clear coat.
+6. Dry-fit everything. Mark LED wire exit notch at bottom.
+7. Glue decor to back panel. Glue name letters (stacked) with tape alignment guide. Glue title letters to bar, then bar to plaque.
+8. Route LED strip around inside of spacer channel, facing inward. Test lights before closing frame.
+9. Glue spacer stack to back panel, then outer frame on top. Clamp/tape until cured.
+10. Add hanger/easel, touch up edges, final clear coat if needed. Photograph lit and unlit for listing/portfolio.
+
+LED NOTES
+- Use 5V USB strip so Ryan can plug into desk USB, power bank, or wall adapter.
+- Keep strip hidden behind outer frame lip so you see glow, not individual diodes.
+- Leave wire slack inside channel; strain-relieve exit hole with hot glue.
+
+PRICING IDEA (adjust to your costs/time)
+- Materials + LED: estimate your actual cost per plaque
+- Suggested sale: $75-$120 depending on size, LED, and personalization
+- Personalized name/title included; rush fee optional
+
+NEXT STEP
+- Confirm finished size and material thickness you have on hand, then resize SVG if needed before first full cut.
