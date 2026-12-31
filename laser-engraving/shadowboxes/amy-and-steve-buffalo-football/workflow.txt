@@ -1,0 +1,34 @@
+Amy and Steve - Buffalo Football Shadowbox
+Workflow / Build Notes
+==========================================
+
+DESIGN
+- Buffalo football shadowbox, mafia wording removed, "Amy and Steve" added.
+- Traced from generated clean line art, like the earrings. Portrait, about 220 x 267mm design (224 x 269mm total file). Scale all layers together for a different size.
+- Files: amy-steve-buffalo-traced.svg, amy-steve-buffalo-traced-preview.png, workflow.txt
+- Colors in SVG: BLUE = engrave, RED = cut outline + 2mm toothpick alignment pinholes, GREEN dashed = guide ignore/delete.
+
+LAYERS (back to front, 7 named layers)
+1. Back panel - dark navy/black paint
+2. Decor - buffalo / flag / football engrave, paint blue/red/white/brown accents
+3. Raised name - "Amy and Steve", cut 2 copies and stack for depth, white face with blue shadow layer
+4. Banner bar - red paint
+5. Raised banner letters - "BUFFALO FOOTBALL", white
+6. LED channel spacer - stack 2-4 layers of 3mm ply = 6-12mm cavity for small LED strip and wiring. Notch bottom for wire exit.
+7. Outer frame - natural wood, clear coat. Frame lip hides LED strip so only glow shows.
+
+TOOTHPICK ALIGNMENT
+- Four 2mm pinholes near corners at same coordinates on every layer. Include them when cutting each layer, do not move/resize one layer alone.
+- Lay back panel face up, toothpicks upright through corner holes, slide each layer down over toothpicks, glue, remove toothpicks before glue sets, fill/hide holes under frame.
+
+LED / WIRING CAVITY
+- Yes, room for small LEDs: spacer stack creates cavity around inside frame.
+- Use 5V USB LED strip, warm white, remote/dimmer if possible. Route inside spacer channel facing inward, leave slack, strain-relieve wire exit at bottom notch, test before gluing outer frame.
+
+WORKFLOW
+1. Confirm size/material thickness. Test toothpick fit on scrap (2.0mm, adjust 2.2mm if tight).
+2. Import SVG at 224x269mm, delete/ignore green guides.
+3. Engrave first, then cut.
+4. Sand, paint layers before assembly.
+5. Dry-fit on toothpicks, glue decor/name/banner, route/test LED, glue spacer stack, glue frame last, clamp/tape.
+6. Add hanger/easel feet, touch up, photograph lit and unlit.
