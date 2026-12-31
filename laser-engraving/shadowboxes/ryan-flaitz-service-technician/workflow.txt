@@ -60,3 +60,19 @@ PRICING IDEA (adjust to your costs/time)
 
 NEXT STEP
 - Confirm finished size and material thickness you have on hand, then resize SVG if needed before first full cut.
+
+UPDATE - TRACED VERSION + TOOTHPICK ALIGNMENT PINHOLES
+======================================================
+- Use ryan-flaitz-traced.svg (traced from generated line art, like the earrings). It replaces the first hand-drawn layers file.
+- Size about 284 x 218mm total, design about 280 x 216mm. Blue = engrave, Red = cut.
+- Every layer/file now has four 2mm toothpick alignment pinholes, one near each corner at (10,10), (274,10), (10,208), (274,208) mm, with green dashed guide circles (ignore/delete green).
+- When you cut each separate layer (back panel, spacer/LED channel, frame, decor, name, title bar), include those same four corner pinholes in every layer at the exact same coordinates. Do not move/resize one layer without the others.
+- Stacking with toothpicks:
+  1. Cut all layers with pinholes. Keep masking on if painting.
+  2. Lay back panel face up. Push toothpicks/skewers upright through its four corner holes (tape toothpicks to table/back if needed).
+  3. Slide decor layer down over toothpicks, check alignment, glue.
+  4. Slide spacer/LED channel layers over toothpicks one at a time, glue each. Route LED strip inside channel before final frame.
+  5. Slide raised name/title pieces into place using toothpicks through their corner holes if cut as full sheets, or align to engraved guides if cut as individual letters. Glue, then remove toothpicks before glue sets.
+  6. Slide outer frame over toothpicks last, glue, clamp/tape, then pull toothpicks out.
+  7. Fill pinholes with wood filler / paint if visible, or hide them under frame lip. Test toothpick fit on scrap first: 2.0mm hole, enlarge to 2.2mm if tight, shrink if loose.
+- Layer stack order reminder: back panel -> decor (gear/car/wrench engrave) -> raised name -> title bar + raised title letters -> LED spacer stack -> outer frame.
