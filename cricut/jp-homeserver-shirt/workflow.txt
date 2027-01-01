@@ -1,0 +1,28 @@
+JP-HOMESERVER SHIRT - 2-LAYER HTV WORKFLOW
+Design size: 11" wide x 5.4" tall (chest logo for a black shirt)
+Files: jp-homeserver-shirt-2layer.svg (cut file), jp-homeserver-shirt-preview.png (preview)
+
+WHY THIS VERSION
+Simplified from the mockup: no tiny dots/details, so it weeds clean and survives washing.
+White layer = rack outline + JP-HOMESERVER + side rules
+Blue layer  = wifi arcs + rack slots/dots + hyphen + jp-homeserver.com
+
+YOU NEED
+Black shirt, white HTV, blue HTV, StandardGrip mat, weeding tool, parchment or Teflon sheet, heat press (or EasyPress Mini for a test, pressed in overlapping sections)
+
+STEPS
+1. Upload the SVG to Cricut Design Space. Keep it 11" wide. The white and blue groups are separate layers.
+2. MIRROR both layers before cutting. HTV is always cut mirrored.
+3. Cut white HTV first: shiny/carrier side DOWN on the mat, dial/setting to Iron-On.
+4. Cut blue HTV the same way.
+5. Weed both: peel away everything that is not the logo, including inside the O, P, R, A and the rack interior. Logo stays on the clear carrier.
+6. Pre-press the shirt 5 seconds to remove moisture. Position logo about 3" below the collar, centered.
+7. Press WHITE layer first: parchment over it, about 315F for 15 seconds, firm pressure. Peel carrier (warm or cool per your vinyl brand).
+8. Line up BLUE layer over/inside the white, parchment over it, press 15 seconds again. Peel.
+9. Final press: parchment over the whole logo, 10 seconds to seal edges.
+10. Wait 24 hours before first wash. Wash inside-out, cold, gentle. Hang dry or low tumble.
+
+TIPS
+- Do a scrap test first, especially with a used press: press a small offcut and check it holds after cooling.
+- If a corner lifts, re-press that spot 5-10 seconds with parchment.
+- Smaller left-chest version: scale the whole design to 3.5-4" wide; the EasyPress Mini handles that size in one press.
