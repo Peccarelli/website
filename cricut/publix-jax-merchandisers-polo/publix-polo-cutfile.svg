@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="6in" height="2in" viewBox="0 0 576 192">
 <title>Publix Jacksonville Division Merchandisers polo - white HTV, chest + sleeve cart</title>
 <g id="chest" fill="#ffffff">
-<circle cx="52" cy="48" r="34" fill="#ffffff"/><text x="52" y="66" font-family="'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif" font-weight="900" font-size="52" text-anchor="middle" fill="#0b4d2e">p</text><text x="222" y="70" font-family="'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif" font-weight="900" font-size="62" letter-spacing="1" text-anchor="middle">publix</text>
-<path d="M70 88 Q192 108 314 88" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>
-<text x="192" y="128" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="1" text-anchor="middle">Jacksonville Division</text>
-<text x="192" y="164" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="4" text-anchor="middle">Merchandisers</text>
+<circle cx="52" cy="42" r="34" fill="#ffffff"/><text x="52" y="60" font-family="'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif" font-weight="900" font-size="52" text-anchor="middle" fill="#0b4d2e">p</text>
+<text x="222" y="64" font-family="'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif" font-weight="900" font-size="62" letter-spacing="1" text-anchor="middle">publix</text>
+<rect x="30" y="92" width="324" height="5" fill="#ffffff"/>
+<text x="192" y="136" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="34" letter-spacing="3" text-anchor="middle">MERCHANDISER</text>
+<text x="192" y="168" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="1" text-anchor="middle">Jacksonville Division</text>
 </g>
 <g id="sleeve-cart" transform="translate(420,10)" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
 <circle cx="72" cy="72" r="66"/>
