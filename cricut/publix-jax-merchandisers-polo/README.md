@@ -1,6 +1,6 @@
 # Publix Jacksonville Division Merchandisers polo
 
-Dark green polo, white HTV. Chest text (bold PUBLIX / Jacksonville Division / Merchandisers), optional name above logo with a shopping-cart-in-circle on the sleeve.
+Dark green polo, white HTV. Chest text (publix wordmark style / Jacksonville Division / Merchandisers), optional name above logo with a shopping-cart-in-circle on the sleeve.
 
 - `publix-polo-cutfile.svg` - cut file (chest 4 in wide, sleeve cart 1.5 in wide, mirror before cutting)
 - `publix-polo-preview.svg` - preview on dark green

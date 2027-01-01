@@ -19,4 +19,4 @@ Press:
 
 Wash: wait 24 hours, inside-out, cold, gentle. Hang dry or low tumble. No bleach, do not iron directly on print.
 
-Notes: text is live/editable in the SVG so the design can be built on later. Bold block PUBLIX (not cursive), clean sans for the other two lines. Optional personalization: add name in same sans, about 0.35 in tall, centered above PUBLIX.
+Notes: text is live/editable in the SVG so the design can be built on later. Rounded lowercase publix in Blippo Bold style with circle-P (Publix wordmark is custom-modified Blippo Bold); use Arial Rounded MT Bold / Helvetica Rounded in Design Space if available, clean sans for the other two lines. Optional personalization: add name in same sans, about 0.35 in tall, centered above PUBLIX.

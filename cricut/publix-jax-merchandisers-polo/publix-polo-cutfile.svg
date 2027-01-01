@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="6in" height="2in" viewBox="0 0 576 192">
 <title>Publix Jacksonville Division Merchandisers polo - white HTV, chest + sleeve cart</title>
 <g id="chest" fill="#ffffff">
-<text x="192" y="70" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="62" letter-spacing="6" text-anchor="middle">PUBLIX</text>
+<circle cx="52" cy="48" r="34" fill="#ffffff"/><text x="52" y="66" font-family="'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif" font-weight="900" font-size="52" text-anchor="middle" fill="#0b4d2e">p</text><text x="222" y="70" font-family="'Arial Rounded MT Bold','Helvetica Rounded',Arial,sans-serif" font-weight="900" font-size="62" letter-spacing="1" text-anchor="middle">publix</text>
 <path d="M70 88 Q192 108 314 88" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>
 <text x="192" y="128" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="1" text-anchor="middle">Jacksonville Division</text>
 <text x="192" y="164" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="4" text-anchor="middle">Merchandisers</text>
