@@ -19,4 +19,4 @@ Press:
 
 Wash: wait 24 hours, inside-out, cold, gentle. Hang dry or low tumble. No bleach, do not iron directly on print.
 
-Notes: text is live/editable in the SVG so the design can be built on later. If Design Space substitutes the font, pick a bold italic serif for Publix and a clean sans for the other two lines.
+Notes: text is live/editable in the SVG so the design can be built on later. Bold block PUBLIX (not cursive), clean sans for the other two lines. Optional personalization: add name in same sans, about 0.35 in tall, centered above PUBLIX.

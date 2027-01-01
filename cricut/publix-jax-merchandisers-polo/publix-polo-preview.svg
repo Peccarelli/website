@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="6in" height="2in" viewBox="0 0 576 192">
 <rect width="576" height="192" fill="#0b4d2e"/>
 <g id="chest" fill="#ffffff">
-<text x="192" y="70" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="64" text-anchor="middle">Publix</text>
+<text x="192" y="70" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="62" letter-spacing="6" text-anchor="middle">PUBLIX</text>
 <path d="M70 88 Q192 108 314 88" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>
 <text x="192" y="128" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="1" text-anchor="middle">Jacksonville Division</text>
 <text x="192" y="164" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="4" text-anchor="middle">Merchandisers</text>
