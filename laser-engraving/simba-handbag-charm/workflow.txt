@@ -1,0 +1,11 @@
+Simba handbag charm - ONE piece, engraved both sides. No gluing.
+32mm circle, string hole 3.3mm in top tab.
+
+1. FRONT (cat-charm-front.svg): engrave blue, then cut red.
+   Tip: cut a matching circle hole in scrap/cardboard first as a jig,
+   or leave the piece sitting in its cut-out sheet so it cannot move.
+2. Flip the piece over left-right, like turning a page. Hole stays at top.
+3. BACK (cat-charm-back-engrave.svg): engrave blue only, NO cut.
+   Green circle is an alignment guide - set it to ignore.
+   Convert the Simba text to outlines/paths before sending.
+4. Thread string through the top hole.
